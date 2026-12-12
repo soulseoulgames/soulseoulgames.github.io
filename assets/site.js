@@ -22,17 +22,37 @@
     if (base === 'in') return 'id';
     return byId.get(base);
   }
-  const explicit = matchLanguage(new URLSearchParams(location.search).get('lang'));
-  const locale = explicit || [...(navigator.languages || []),navigator.language].map(matchLanguage).find(Boolean) || 'en';
-  const dict = all[locale] || all.ko;
+  // Public links are static HTML files. Only the two entry pages follow browser preferences.
+  const entry = root.hasAttribute('data-entry');
   const isPolicy = document.body.dataset.view === 'privacy';
+  const assets = entry ? 'assets/' : '../assets/';
+  const route = (code, policy = isPolicy) =>
+    (entry ? 'lang/' : '') + code.toLowerCase() + (policy ? '-privacy' : '') + '.html';
+  const incoming = new URLSearchParams(location.search);
+  const explicit = matchLanguage(incoming.get('lang'));
+  if (explicit && (entry || explicit !== root.lang)) {
+    const dest = new URL(route(explicit),location.href);
+    incoming.delete('lang');
+    dest.search = incoming.toString();
+    dest.hash = location.hash;
+    location.replace(dest.href);
+    return;
+  }
+  const preferred = [...(navigator.languages || []), navigator.language].map(matchLanguage).find(Boolean);
+  const locale = entry ? (preferred || 'en') : root.lang;
+  const dict = all[locale] || all.ko;
   const rtl = locale === 'ar';
   const email = 'soulseoulgames@gmail.com';
-  const studio = locale === 'ko' ? '소울서울 SoulSeoul' : 'SoulSeoul';
   root.lang = locale;
   root.dir = rtl ? 'rtl' : 'ltr';
-  document.title = isPolicy ? dict.privacy + ' | ' + studio : studio + ' | ' + dict.title;
-  $('meta[name="description"]').content = isPolicy ? dict.scope : [studio,dict.tag,dict.title,dict.support].join(' · ');
+  if (entry) {
+    const title = isPolicy ? dict.policyTitle : dict.pageTitle;
+    const desc = isPolicy ? dict.scope : dict.description;
+    document.title = title;
+    each('meta[property="og:title"],meta[name="twitter:title"]', m => m.content = title);
+    each('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]', m => m.content = desc);
+    $('meta[property="og:locale"]').content = dict.ogLocale;
+  }
   each('[data-t]', el => {
     if (typeof dict[el.dataset.t] === 'string') el.textContent = dict[el.dataset.t];
   });
@@ -43,16 +63,17 @@
   });
   each('[data-page]', el => {
     const [path, hash] = el.dataset.page.split('#');
-    el.setAttribute('href', path + '?lang=' + locale + (hash ? '#' + hash : ''));
+    el.setAttribute('href', route(locale, path === 'privacy.html') + (hash ? '#' + hash : ''));
   });
   each('[data-cover]', el => {
-    el.src = 'assets/game/cover-' + dict.cover + '.webp';
+    el.src = assets + 'game/cover-' + dict.cover + '.webp';
     el.alt = dict.title + ' · Steam';
   });
   each('[data-steam]', el => {
-    if (dict.steamCode === 'arabic') return;
     const address = new URL(el.href);
-    address.searchParams.set('l',dict.steamCode);
+    address.searchParams.set('utm_source','website');
+    if (dict.steamCode !== 'arabic') address.searchParams.set('l',dict.steamCode);
+    else address.searchParams.delete('l');
     el.href = address.href;
   });
   if (isPolicy) {
@@ -72,7 +93,7 @@
   const grid = $('.lang-grid');
   for (const [code, entry] of Object.entries(all)) {
     const a = document.createElement('a');
-    a.href = '?lang=' + code + location.hash;
+    a.href = route(code) + location.hash;
     a.hreflang = a.lang = code;
     a.dir = code === 'ar' ? 'rtl' : 'ltr';
     a.textContent = entry.name;
@@ -104,7 +125,7 @@
     }
   });
   button.addEventListener('click', () => {
-    each('.lang-grid a', a => { a.href = '?lang=' + a.hreflang + location.hash; });
+    each('.lang-grid a', a => { a.href = route(a.hreflang) + location.hash; });
     lang.showModal();
     const active = grid.querySelector('[aria-current]');
     if (active) grid.scrollTop = Math.max(0, active.offsetTop - grid.offsetTop - grid.clientHeight / 2 + 24);
@@ -147,7 +168,7 @@
     const n = captions.length;
     function show(i) {
       index = (i+n)%n;
-      photo.src = 'assets/game/' + (locale === 'ko' ? 'ko' : 'en') + '-' + (index + 1) + '.webp';
+      photo.src = assets + 'game/' + (locale === 'ko' ? 'ko' : 'en') + '-' + (index + 1) + '.webp';
       photo.alt = captions[index];
       $('.caption').textContent = captions[index];
       $('figcaption small').textContent = (index+1) + ' / ' + n;

@@ -1,4 +1,4 @@
-// Both pages share these translations. The Korean HTML also works without scripts.
+// Translations and sharing metadata for the studio and privacy pages.
 window.SoulSeoulLanguages = {
   "ko": {
     "name": "한국어",
@@ -36,7 +36,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "서울 좀비 시티",
     "cover": "ko",
-    "steamCode": "koreana"
+    "steamCode": "koreana",
+    "pageTitle": "소울서울 SoulSeoul | 서울 좀비 시티",
+    "policyTitle": "개인정보처리방침 | 소울서울 · SoulSeoul",
+    "description": "소울서울 SoulSeoul 공식 홈페이지에서 서울 좀비 시티의 게임 소개와 스크린샷을 살펴보고 Steam 상점과 고객지원을 이용하세요.",
+    "ogLocale": "ko_KR"
   },
   "en": {
     "name": "English",
@@ -74,7 +78,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "english"
+    "steamCode": "english",
+    "pageTitle": "SoulSeoul | Seoul Zombie City",
+    "policyTitle": "Privacy policy | SoulSeoul",
+    "description": "Discover Seoul Zombie City from indie studio SoulSeoul. View screenshots, find the game on Steam, or contact us for support.",
+    "ogLocale": "en_US"
   },
   "ja": {
     "name": "日本語",
@@ -112,7 +120,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "ソウル・ゾンビ・シティ",
     "cover": "ja",
-    "steamCode": "japanese"
+    "steamCode": "japanese",
+    "pageTitle": "SoulSeoul | ソウル・ゾンビ・シティ · サポート",
+    "policyTitle": "プライバシーポリシー | SoulSeoul",
+    "description": "インディーゲームスタジオSoulSeoulの公式サイトです。『ソウル・ゾンビ・シティ』の紹介やスクリーンショット、Steamストア、サポート窓口をご案内します。",
+    "ogLocale": "ja_JP"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -150,7 +162,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "首尔丧尸城",
     "cover": "zh-CN",
-    "steamCode": "schinese"
+    "steamCode": "schinese",
+    "pageTitle": "SoulSeoul | 首尔丧尸城 · 客户支持",
+    "policyTitle": "隐私政策 | SoulSeoul",
+    "description": "欢迎来到独立游戏工作室 SoulSeoul 的官方网站。了解《首尔丧尸城》，浏览游戏截图，前往 Steam 商店或联系客服。",
+    "ogLocale": "zh_CN"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -188,7 +204,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "首爾殭屍城",
     "cover": "zh-TW",
-    "steamCode": "tchinese"
+    "steamCode": "tchinese",
+    "pageTitle": "SoulSeoul | 首爾殭屍城 · 客服支援",
+    "policyTitle": "隱私權政策 | SoulSeoul",
+    "description": "歡迎來到獨立遊戲工作室 SoulSeoul 的官方網站。探索《首爾殭屍城》、瀏覽遊戲擷圖、前往 Steam 商店或聯絡客服。",
+    "ogLocale": "zh_TW"
   },
   "fr": {
     "name": "Français",
@@ -226,7 +246,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "french"
+    "steamCode": "french",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Assistance",
+    "policyTitle": "Politique de confidentialité | SoulSeoul",
+    "description": "Découvrez Seoul Zombie City, un jeu du studio indépendant SoulSeoul. Consultez les captures d’écran, retrouvez le jeu sur Steam ou contactez notre assistance.",
+    "ogLocale": "fr_FR"
   },
   "de": {
     "name": "Deutsch",
@@ -264,7 +288,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "german"
+    "steamCode": "german",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "policyTitle": "Datenschutzerklärung | SoulSeoul",
+    "description": "Entdecke Seoul Zombie City vom Indie-Studio SoulSeoul. Hier findest du Screenshots, die Steam-Seite und Kontakt zu unserem Support.",
+    "ogLocale": "de_DE"
   },
   "es": {
     "name": "Español (España)",
@@ -302,7 +330,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "spanish"
+    "steamCode": "spanish",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Soporte",
+    "policyTitle": "Política de privacidad | SoulSeoul",
+    "description": "Descubre Seoul Zombie City, del estudio indie SoulSeoul. Consulta las capturas de pantalla, visita la tienda de Steam o contacta con nuestro equipo de soporte.",
+    "ogLocale": "es_ES"
   },
   "es-419": {
     "name": "Español (Latinoamérica)",
@@ -340,7 +372,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "latam"
+    "steamCode": "latam",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Soporte",
+    "policyTitle": "Política de privacidad | SoulSeoul",
+    "description": "Conoce Seoul Zombie City, del estudio indie SoulSeoul. Mira las capturas de pantalla, visita la tienda de Steam o comunícate con nuestro equipo de soporte.",
+    "ogLocale": "es_MX"
   },
   "pt": {
     "name": "Português (Portugal)",
@@ -378,7 +414,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "portuguese"
+    "steamCode": "portuguese",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Apoio",
+    "policyTitle": "Política de privacidade | SoulSeoul",
+    "description": "Descobre Seoul Zombie City, do estúdio independente SoulSeoul. Vê as capturas de ecrã, visita a loja Steam ou contacta a nossa equipa de apoio.",
+    "ogLocale": "pt_PT"
   },
   "pt-BR": {
     "name": "Português (Brasil)",
@@ -416,7 +456,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "brazilian"
+    "steamCode": "brazilian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Suporte",
+    "policyTitle": "Política de privacidade | SoulSeoul",
+    "description": "Conheça Seoul Zombie City, do estúdio indie SoulSeoul. Veja as capturas de tela, acesse a loja Steam ou fale com nossa equipe de suporte.",
+    "ogLocale": "pt_BR"
   },
   "it": {
     "name": "Italiano",
@@ -454,7 +498,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "italian"
+    "steamCode": "italian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Assistenza",
+    "policyTitle": "Informativa sulla privacy | SoulSeoul",
+    "description": "Scopri Seoul Zombie City, il gioco dello studio indipendente SoulSeoul. Guarda gli screenshot, visita il negozio di Steam o contatta l’assistenza.",
+    "ogLocale": "it_IT"
   },
   "nl": {
     "name": "Nederlands",
@@ -492,7 +540,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "dutch"
+    "steamCode": "dutch",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "policyTitle": "Privacybeleid | SoulSeoul",
+    "description": "Ontdek Seoul Zombie City van indiestudio SoulSeoul. Bekijk screenshots, bezoek de Steam-winkel of neem contact op met ons supportteam.",
+    "ogLocale": "nl_NL"
   },
   "da": {
     "name": "Dansk",
@@ -530,7 +582,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "danish"
+    "steamCode": "danish",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "policyTitle": "Privatlivspolitik | SoulSeoul",
+    "description": "Oplev Seoul Zombie City fra indiestudiet SoulSeoul. Se skærmbilleder, find spillet på Steam, eller kontakt vores support.",
+    "ogLocale": "da_DK"
   },
   "sv": {
     "name": "Svenska",
@@ -568,7 +624,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "swedish"
+    "steamCode": "swedish",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "policyTitle": "Integritetspolicy | SoulSeoul",
+    "description": "Upptäck Seoul Zombie City från indiestudion SoulSeoul. Se skärmbilder, hitta spelet på Steam eller kontakta vår support.",
+    "ogLocale": "sv_SE"
   },
   "no": {
     "name": "Norsk",
@@ -606,7 +666,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "norwegian"
+    "steamCode": "norwegian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Brukerstøtte",
+    "policyTitle": "Personvernerklæring | SoulSeoul",
+    "description": "Oppdag Seoul Zombie City fra indiestudioet SoulSeoul. Se skjermbilder, finn spillet på Steam eller kontakt brukerstøtten vår.",
+    "ogLocale": "nb_NO"
   },
   "fi": {
     "name": "Suomi",
@@ -644,7 +708,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "finnish"
+    "steamCode": "finnish",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Tuki",
+    "policyTitle": "Tietosuojaseloste | SoulSeoul",
+    "description": "Tutustu SoulSeoul-indiepelistudion peliin Seoul Zombie City. Katso kuvakaappaukset, siirry Steam-kauppaan tai ota yhteyttä tukeen.",
+    "ogLocale": "fi_FI"
   },
   "pl": {
     "name": "Polski",
@@ -682,7 +750,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "polish"
+    "steamCode": "polish",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Pomoc",
+    "policyTitle": "Polityka prywatności | SoulSeoul",
+    "description": "Poznaj Seoul Zombie City niezależnego studia SoulSeoul. Zobacz zrzuty ekranu, odwiedź sklep Steam lub skontaktuj się z pomocą techniczną.",
+    "ogLocale": "pl_PL"
   },
   "cs": {
     "name": "Čeština",
@@ -720,7 +792,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "czech"
+    "steamCode": "czech",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Podpora",
+    "policyTitle": "Zásady ochrany osobních údajů | SoulSeoul",
+    "description": "Objev hru Seoul Zombie City od nezávislého studia SoulSeoul. Prohlédni si snímky obrazovky, navštiv Steam nebo kontaktuj podporu.",
+    "ogLocale": "cs_CZ"
   },
   "ru": {
     "name": "Русский",
@@ -758,7 +834,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "russian"
+    "steamCode": "russian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Поддержка",
+    "policyTitle": "Политика конфиденциальности | SoulSeoul",
+    "description": "Знакомьтесь с Seoul Zombie City от инди-студии SoulSeoul. Посмотрите скриншоты, откройте страницу игры в Steam или обратитесь в поддержку.",
+    "ogLocale": "ru_RU"
   },
   "uk": {
     "name": "Українська",
@@ -796,7 +876,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "ukrainian"
+    "steamCode": "ukrainian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Підтримка",
+    "policyTitle": "Політика конфіденційності | SoulSeoul",
+    "description": "Дізнайтеся більше про Seoul Zombie City від інді-студії SoulSeoul. Перегляньте знімки екрана, відкрийте сторінку в Steam або зверніться до підтримки.",
+    "ogLocale": "uk_UA"
   },
   "bg": {
     "name": "Български",
@@ -834,7 +918,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "bulgarian"
+    "steamCode": "bulgarian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Поддръжка",
+    "policyTitle": "Политика за поверителност | SoulSeoul",
+    "description": "Открий Seoul Zombie City на независимото студио SoulSeoul. Разгледай екранните снимки, посети Steam или се свържи с екипа за поддръжка.",
+    "ogLocale": "bg_BG"
   },
   "hu": {
     "name": "Magyar",
@@ -872,7 +960,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "hungarian"
+    "steamCode": "hungarian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Ügyfélszolgálat",
+    "policyTitle": "Adatkezelési tájékoztató | SoulSeoul",
+    "description": "Ismerd meg a SoulSeoul független stúdió Seoul Zombie City című játékát. Nézd meg a képernyőképeket, keresd fel a Steam áruházat vagy írj az ügyfélszolgálatnak.",
+    "ogLocale": "hu_HU"
   },
   "ro": {
     "name": "Română",
@@ -910,7 +1002,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "romanian"
+    "steamCode": "romanian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Asistență",
+    "policyTitle": "Politica de confidențialitate | SoulSeoul",
+    "description": "Descoperă Seoul Zombie City de la studioul independent SoulSeoul. Vezi capturile de ecran, vizitează magazinul Steam sau contactează echipa de asistență.",
+    "ogLocale": "ro_RO"
   },
   "el": {
     "name": "Ελληνικά",
@@ -948,7 +1044,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "greek"
+    "steamCode": "greek",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Υποστήριξη",
+    "policyTitle": "Πολιτική απορρήτου | SoulSeoul",
+    "description": "Γνώρισε το Seoul Zombie City από το ανεξάρτητο στούντιο SoulSeoul. Δες στιγμιότυπα, βρες το παιχνίδι στο Steam ή επικοινώνησε με την υποστήριξη.",
+    "ogLocale": "el_GR"
   },
   "tr": {
     "name": "Türkçe",
@@ -986,7 +1086,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "turkish"
+    "steamCode": "turkish",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Destek",
+    "policyTitle": "Gizlilik politikası | SoulSeoul",
+    "description": "Bağımsız oyun stüdyosu SoulSeoul’un Seoul Zombie City oyununu keşfet. Ekran görüntülerine göz at, Steam mağazasını ziyaret et veya destek ekibimize ulaş.",
+    "ogLocale": "tr_TR"
   },
   "ar": {
     "name": "العربية",
@@ -1024,7 +1128,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "ar",
-    "steamCode": "arabic"
+    "steamCode": "arabic",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · الدعم",
+    "policyTitle": "سياسة الخصوصية | SoulSeoul",
+    "description": "اكتشف لعبة Seoul Zombie City من استوديو SoulSeoul المستقل. شاهد لقطات الشاشة أو انتقل إلى متجر Steam أو تواصل مع فريق الدعم.",
+    "ogLocale": "ar_SA"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -1062,7 +1170,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "indonesian"
+    "steamCode": "indonesian",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Dukungan",
+    "policyTitle": "Kebijakan privasi | SoulSeoul",
+    "description": "Kenali Seoul Zombie City dari studio gim indie SoulSeoul. Lihat tangkapan layar, kunjungi toko Steam, atau hubungi tim dukungan kami.",
+    "ogLocale": "id_ID"
   },
   "ms": {
     "name": "Bahasa Melayu",
@@ -1100,7 +1212,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "malay"
+    "steamCode": "malay",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Sokongan",
+    "policyTitle": "Dasar privasi | SoulSeoul",
+    "description": "Terokai Seoul Zombie City daripada studio permainan indie SoulSeoul. Lihat tangkapan skrin, kunjungi kedai Steam atau hubungi pasukan sokongan kami.",
+    "ogLocale": "ms_MY"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -1138,7 +1254,11 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "vietnamese"
+    "steamCode": "vietnamese",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · Hỗ trợ",
+    "policyTitle": "Chính sách quyền riêng tư | SoulSeoul",
+    "description": "Khám phá Seoul Zombie City của studio game độc lập SoulSeoul. Xem ảnh chụp màn hình, đến cửa hàng Steam hoặc liên hệ với đội ngũ hỗ trợ.",
+    "ogLocale": "vi_VN"
   },
   "th": {
     "name": "ไทย",
@@ -1176,6 +1296,10 @@ window.SoulSeoulLanguages = {
     ],
     "title": "Seoul Zombie City",
     "cover": "en",
-    "steamCode": "thai"
+    "steamCode": "thai",
+    "pageTitle": "SoulSeoul | Seoul Zombie City · ฝ่ายสนับสนุน",
+    "policyTitle": "นโยบายความเป็นส่วนตัว | SoulSeoul",
+    "description": "รู้จัก Seoul Zombie City จากสตูดิโอเกมอินดี้ SoulSeoul ดูภาพหน้าจอเกม ไปที่ร้านค้า Steam หรือติดต่อทีมสนับสนุนของเรา",
+    "ogLocale": "th_TH"
   }
 };
