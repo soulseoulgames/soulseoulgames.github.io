@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>隱私權政策 | SoulSeoul</title>
-  <meta name="description" content="本政策適用於 SoulSeoul 官方網站及電子郵件客服。">
+  <title>隱私權政策 | 首爾殭屍城 · SoulSeoul</title>
+  <meta name="description" content="本政策適用於 SoulSeoul 開發的 Android 版《首爾殭屍城》、官方網站及電子郵件客服。">
   <meta name="theme-color" content="#0e0e20">
   <meta name="referrer" content="no-referrer">
   
@@ -102,8 +102,8 @@
   <meta property="og:locale:alternate" content="ms_MY">
   <meta property="og:locale:alternate" content="vi_VN">
   <meta property="og:locale:alternate" content="th_TH">
-  <meta property="og:title" content="隱私權政策 | SoulSeoul">
-  <meta property="og:description" content="本政策適用於 SoulSeoul 官方網站及電子郵件客服。">
+  <meta property="og:title" content="隱私權政策 | 首爾殭屍城 · SoulSeoul">
+  <meta property="og:description" content="本政策適用於 SoulSeoul 開發的 Android 版《首爾殭屍城》、官方網站及電子郵件客服。">
   <meta property="og:url" content="https://soulseoulgames.github.io/lang/zh-tw-privacy.html">
   <meta property="og:image" content="https://soulseoulgames.github.io/assets/share.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -111,13 +111,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="SoulSeoul">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="隱私權政策 | SoulSeoul">
-  <meta name="twitter:description" content="本政策適用於 SoulSeoul 官方網站及電子郵件客服。">
+  <meta name="twitter:title" content="隱私權政策 | 首爾殭屍城 · SoulSeoul">
+  <meta name="twitter:description" content="本政策適用於 SoulSeoul 開發的 Android 版《首爾殭屍城》、官方網站及電子郵件客服。">
   <meta name="twitter:image" content="https://soulseoulgames.github.io/assets/share.jpg">
   <meta name="twitter:image:alt" content="SoulSeoul">
   <link rel="icon" href="../assets/cat.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script defer src="../assets/languages.js"></script>
+  <link rel="stylesheet" href="../assets/site.css?v=20261215">
+  <script defer src="../assets/languages.js?v=20261215"></script>
   <script defer src="../assets/site.js"></script>
 </head>
 <body id="top" data-view="privacy">
@@ -137,19 +137,44 @@
   </header>
   <main class="policy wrap">
     <h1 data-t="privacy">隱私權政策</h1>
-    <div class="policy-info"><bdi>SoulSeoul</bdi> <time datetime="2026-12-12">2026年12月12日</time></div>
-    <p data-t="scope">本政策適用於 SoulSeoul 官方網站及電子郵件客服。</p>
-    <section>
+    <div class="policy-info"><bdi>SoulSeoul</bdi> <time datetime="2026-12-15">2026年12月15日</time></div>
+    <p data-t="scope">本政策適用於 SoulSeoul 開發的 Android 版《首爾殭屍城》、官方網站及電子郵件客服。</p>
+    <div class="policy-jump">
+      <a href="#android">Android</a>
+      <a href="#google-play">Google Play</a>
+      <a href="#website" data-t="website">網站</a>
+      <a href="#contact" data-t="support">客服支援</a>
+    </div>
+    <section id="android" aria-labelledby="app-title">
+      <h2 id="app-title" data-t="title">首爾殭屍城</h2>
+      <div class="app-build"><bdi dir="ltr">Android 1.0.1</bdi><code dir="ltr">com.soulseoul.szc</code></div>
+      <p data-t="appPolicy">遊戲不蒐集個人資料，不會將其傳送至裝置外，也不會與第三方分享。遊戲不與開發者伺服器通訊，不要求包含網路存取在內的任何 Android 權限。遊戲沒有註冊、登入或應用程式內購功能，也不使用廣告、行為分析或當機回報 SDK。</p>
+      <h3 data-t="deviceHeading">裝置識別碼</h3>
+      <p data-t="devicePolicy">啟動時，Godot 引擎會讀取 Android 裝置識別碼 ANDROID_ID，僅在遊戲執行期間於裝置記憶體中處理。遊戲不會用它辨識玩家，也不會將其寫入檔案或傳送至裝置外。</p>
+      <h3 data-t="storageHeading">本機儲存與安全</h3>
+      <p data-t="storagePolicy">遊戲進度、時間迴圈紀錄、語言、啟動次數、音量與速度設定、結局和 CG 解鎖紀錄只儲存在裝置的應用程式專屬內部儲存空間。Android 會限制其他應用程式存取這個空間。</p>
+      <p data-t="capturePolicy">為了在角色死亡或達成結局時呈現倒轉效果，遊戲只將自行繪製的畫面儲存在此空間，不會擷取其他應用程式的畫面或相簿中的相片。</p>
+      <h3 data-t="retentionHeading">保留與刪除</h3>
+      <p data-t="retentionPolicy">在 Android 設定中清除遊戲的應用程式資料或解除安裝遊戲，即可刪除該裝置的本機遊戲紀錄。SoulSeoul 不在伺服器上保留副本。</p>
+      <p data-t="backupPolicy">遊戲沒有雲端存檔功能，Android 自動雲端備份也已停用。在 Android 12 以上版本，部分製造商仍可能支援將資料移轉到新裝置。</p>
+    </section>
+    <section id="google-play">
+      <h2>Google Play</h2>
+      <p data-t="playPolicy">Google Play 處理首次購買遊戲的付款及應用程式發布。Google Play 安全防護可能會在安裝時檢查應用程式是否有害。</p>
+      <p data-t="vitalsPolicy">如果您同意分享使用情況和診斷資訊，Google 可能會透過 Android vitals 向 SoulSeoul 提供當機統計等資訊。上述 Google 服務的資料處理適用 Google 隱私權政策。</p>
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google · <span data-t="privacy">隱私權政策</span></a>
+    </section>
+    <section id="website">
       <h2 data-t="website">網站</h2>
       <p data-t="sitePolicy">本站採用靜態網頁，沒有註冊或登入功能。我們不透過自有伺服器蒐集個人資料，也不使用追蹤 Cookie、廣告 SDK 或分析 SDK。</p>
       <a href="zh-tw.html" data-page="index.html"><bdi>soulseoulgames.github.io</bdi></a>
     </section>
-    <section>
+    <section id="hosting">
       <h2>GitHub Pages</h2>
       <p data-t="hostingPolicy">網站代管服務 GitHub Pages 基於安全考量，會記錄並儲存訪客的 IP 位址。</p>
       <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">GitHub · <span data-t="privacy">隱私權政策</span></a>
     </section>
-    <section>
+    <section id="contact">
       <h2 data-t="support">客服支援</h2>
       <p data-t="mailPolicy">您的電子郵件地址、來信內容與附件僅用於回覆您的問題。客服處理完畢或收到刪除請求時，我們會立即刪除這些資料。如有隱私相關問題或要申請刪除，請寄信至下方信箱。</p>
       <div class="contact" dir="ltr">
@@ -157,10 +182,6 @@
           <button type="button" class="copy icon-btn js" aria-label="複製電子郵件地址" data-label="copy"><svg aria-hidden="true" class="" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 4V3H5a2 2 0 0 0-2 2v10h1"/></svg><svg aria-hidden="true" class="tick" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12 5 5 10-11"/></svg></button>
           <span class="copy-note" role="status" aria-live="polite"></span>
         </div>
-    </section>
-    <section>
-      <h2>Android</h2>
-      <p data-t="appPolicy">待 Android 應用程式的發行與使用的 SDK 確定後，我們會在獨立章節或文件中公布應用程式的隱私權政策。</p>
     </section>
   </main>
   <noscript>
