@@ -119,6 +119,7 @@
   <link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/languages.js"></script>
   <script defer src="assets/site.js"></script>
+  <style>.policy-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;font-size:.95rem}.policy-links span{color:var(--sub)}.policy-links a{color:var(--accent);font-weight:570}.policy-links a:hover{text-decoration:underline;text-underline-offset:4px}@media(max-width:650px){.policy-links{width:100%}.policy-links span{width:100%}}</style>
 </head>
 <body id="top" data-view="home">
   <header>
@@ -236,7 +237,7 @@
   <footer>
     <div class="wrap foot">
       <div class="signature"><a class="brand" href="#top"><img src="assets/cat.svg" alt="" width="36" height="32"><bdi lang="en" dir="ltr">SoulSeoul</bdi></a><small dir="ltr">© 2026 SoulSeoul</small></div>
-      <a data-page="privacy.html" href="privacy.html" data-t="privacy">개인정보처리방침</a>
+      <div class="policy-links"><span data-t="privacy">개인정보처리방침</span><a data-page="privacy.html" href="privacy.html" data-t="title">서울 좀비 시티</a><a id="flood-link" href="privacy-flood.html">서울 물난리 시티</a></div>
     </div>
   </footer>
   <dialog id="languages" aria-labelledby="language-title">
@@ -245,5 +246,6 @@
     </div>
     <div class="lang-grid"></div>
   </dialog>
+  <script>document.addEventListener("DOMContentLoaded",function(){const a=document.getElementById("flood-link");const lang=document.documentElement.lang;const names={"ko":"서울 물난리 시티","en":"Seoul Flood City","ja":"ソウル・水びたし・シティ","zh-CN":"首尔水漫城","zh-TW":"首爾水漫城","fr":"Seoul Flood City","de":"Seoul Flood City","es":"Seoul Flood City","es-419":"Seoul Flood City","pt":"Seoul Flood City","pt-BR":"Seoul Flood City","it":"Seoul Flood City","nl":"Seoul Flood City","da":"Seoul Flood City","sv":"Seoul Flood City","no":"Seoul Flood City","fi":"Seoul Flood City","pl":"Seoul Flood City","cs":"Seoul Flood City","ru":"Seoul Flood City","uk":"Seoul Flood City","bg":"Seoul Flood City","hu":"Seoul Flood City","ro":"Seoul Flood City","el":"Seoul Flood City","tr":"Seoul Flood City","ar":"مدينة فيضان سيول","id":"Seoul Flood City","ms":"Seoul Flood City","vi":"Seoul Flood City","th":"Seoul Flood City"};if(names[lang]){a.textContent=names[lang];a.href="privacy-flood.html";}});</script>
 </body>
 </html>
