@@ -105,7 +105,7 @@ footer{border-top:1px solid var(--line);background:#0a0b18}
 .app-build code{color:var(--sub);font:500 .9rem/1.5 ui-monospace,Consolas,monospace}
 .policy h3{margin:24px 0 7px;color:var(--text);font-size:1.16rem;line-height:1.42;letter-spacing:-.01em}
 .policy p+p{margin-top:10px}
-.policy :is(#android,#google-play,#website,#contact):target h2{color:var(--accent)}
+.policy :is(#steam,#zombie,#flood,#website,#contact):target h2{color:var(--accent)}
 /* Language chooser and screenshots */
 dialog{color:var(--text);background:#16172c;border:1px solid #393853;border-radius:20px;width:min(92vw,795px);padding:0;box-shadow:0 30px 80px #0805189e;max-width:96vw;max-height:90vh;max-height:90dvh;overscroll-behavior:contain}
 dialog::backdrop{background:#050513c9;backdrop-filter:blur(6px)}
@@ -239,3 +239,5 @@ figcaption small{display:block;color:#bdafd9;font-weight:500;font-size:.88rem}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 
+
+.policy .policy-info span{display:inline-flex;flex-wrap:wrap;gap:4px 10px}.policy .policy-info time{color:var(--text)}.policy .policy-jump{gap:6px 20px}.policy .policy-jump a{padding-block:6px}.policy .platform{font-size:.96rem;font-weight:600;color:var(--accent);margin-top:15px}.policy .platform:hover{text-decoration:underline}.policy :is(h2,h3){display:block;text-wrap:pretty}.policy .sources{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px}.policy .sources a{color:var(--accent);text-underline-offset:4px;text-decoration:underline;font-size:.98rem}.policy .sources a:hover{color:var(--hover)}
