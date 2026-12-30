@@ -60,6 +60,13 @@ h2{font-size:clamp(1.65rem,2.25vw,2.1rem);line-height:1.25;letter-spacing:-.037e
 .pixel,.heart{shape-rendering:crispEdges}
 .game{display:grid;grid-template-columns:1.11fr 1fr;gap:clamp(32px,4.6vw,78px);align-items:center;margin-top:30px}
 .game+.game{margin-top:56px}
+@media(max-width:920px){
+  .game .action{flex:1 1 auto}
+}
+@media(min-width:761px) and (max-width:860px){
+  .wrap.games{max-width:600px}
+  .games .game{grid-template-columns:minmax(0,1fr);gap:25px}
+}
 .cover{display:block;position:relative;overflow:hidden;border-radius:16px;background:#1b1b37}
 .cover img{width:100%;height:auto;transition:transform .36s ease}
 .cover:after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid #ffffff24}

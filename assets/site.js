@@ -66,8 +66,10 @@
     el.setAttribute('href', route(locale, path === 'privacy.html') + (hash ? '#' + hash : ''));
   });
   each('[data-cover]', el => {
-    el.src = assets + 'game/cover-' + dict.cover + '.webp';
-    el.alt = dict.title + ' · Steam';
+    const flood = el.dataset.cover === 'flood';
+    const src = assets + (flood ? dict.floodCover : 'game/cover-' + dict.cover + '.webp');
+    if (el.getAttribute('src') !== src) el.src = src;
+    el.alt = (flood ? dict.floodTitle : dict.title) + ' · Steam';
   });
   each('[data-steam]', el => {
     const address = new URL(el.href);
@@ -164,18 +166,35 @@
   if (gallery) {
     let index = 0;
     const photo = $('#photo');
-    const captions = dict.captions;
-    const n = captions.length;
+    const zombie = {
+      title: dict.title, captions: dict.captions,
+      shots: dict.captions.map((_,i) => (locale === 'ko' ? 'ko' : 'en') + '-' + (i + 1) + '.webp')
+    };
+    const albums = {
+      zombie,
+      flood: { title: dict.floodTitle, captions: dict.floodCaptions, shots: dict.floodShots }
+    };
+    let album = zombie;
     function show(i) {
+      const { captions, shots } = album;
+      const n = shots.length;
       index = (i+n)%n;
-      photo.src = assets + 'game/' + (locale === 'ko' ? 'ko' : 'en') + '-' + (index + 1) + '.webp';
+      photo.src = assets + 'game/' + shots[index];
       photo.alt = captions[index];
       $('.caption').textContent = captions[index];
       $('figcaption small').textContent = (index+1) + ' / ' + n;
     }
-    $('[data-shots]').addEventListener('click', () => {
-      show(0);
-      gallery.showModal();
+    each('[data-shots]', trigger => {
+      const currentAlbum = albums[trigger.dataset.shots] || zombie;
+      const label = currentAlbum.title + ' · ' + dict.screenshots;
+      trigger.setAttribute('aria-label',label);
+      trigger.addEventListener('click', () => {
+        album = currentAlbum;
+        gallery.setAttribute('aria-label',label);
+        gallery.querySelector('.modal-head strong').textContent = label;
+        show(0);
+        gallery.showModal();
+      });
     });
     $('.prev').addEventListener('click', () => show(index - 1));
     $('.next').addEventListener('click', () => show(index + 1));

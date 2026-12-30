@@ -37,9 +37,9 @@ window.SoulSeoulLanguages = {
     "cover": "ko",
     "steamCode": "koreana",
     "retentionHeading": "보관 및 삭제",
-    "pageTitle": "소울서울 SoulSeoul | 서울 좀비 시티",
+    "pageTitle": "소울서울 SoulSeoul | 서울 물난리 시티 · 서울 좀비 시티",
     "policyTitle": "개인정보처리방침 | 소울서울 SoulSeoul · Steam PC",
-    "description": "소울서울 SoulSeoul 공식 홈페이지에서 서울 좀비 시티의 게임 소개와 스크린샷을 살펴보고 Steam 상점과 고객지원을 이용하세요.",
+    "description": "소울서울 공식 홈페이지에서 서울 물난리 시티와 서울 좀비 시티의 게임 소개, 스크린샷, Steam 상점과 고객지원을 확인하세요.",
     "ogLocale": "ko_KR",
     "steamPolicy": "두 게임 모두 진행 상황과 설정을 PC에 저장하며 별도의 소울서울 계정이 필요하지 않습니다. Steam에 연결하면 도전 과제 달성 기록이 Steam 계정에 반영됩니다. Steam Cloud를 켜면 동기화 대상으로 지정된 저장 파일이 Valve 서버에 전송될 수 있습니다.",
     "localPolicy": "로컬 기록은 게임에서 덮어쓰거나 삭제하거나 PC에서 해당 파일을 지울 때까지 남을 수 있습니다. 로컬 파일을 지워도 Steam이나 Epic의 기록이 자동으로 모두 삭제되지는 않습니다. Steam 계정, 구매와 결제, 클라우드 및 기타 플랫폼 기록은 Valve가 처리합니다. 관련 설정과 삭제 요청은 Steam 계정 및 고객지원에서 관리할 수 있습니다.",
@@ -57,7 +57,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Epic은 서비스 제공을 위해 EOS SDK를 통해 임의 세션 ID, API 호출 수, 지연 시간, HTTP 및 내부 상태 코드를 처리합니다.",
     "retention": "Epic은 EOS 요청의 출발지 IP를 기록할 수 있으며 이 로그를 30일간 보관한다고 안내합니다. 이 기간은 다른 식별자나 기록에 일괄 적용되지 않습니다. 그 밖의 보관 기간은 데이터 종류와 서비스 운영 및 법적 요건에 따라 달라질 수 있습니다.",
     "request": "열람·정정·삭제·처리 정지를 요청하려면 아래 주소로 게임명과 요청 사항을 보내 주세요. EOS 기록은 대상 확인을 위해 추가 정보가 필요할 수 있습니다. 소울서울은 요청자와 대상 기록을 확인한 뒤 Epic을 통한 처리 가능 범위와 절차를 안내합니다. 비밀번호나 인증 코드는 보내지 마세요.",
-    "international": "Epic 약관에 따르면 Epic과 그 서비스 제공업체는 미국 등 운영 국가에서 데이터를 처리할 수 있습니다."
+    "international": "Epic 약관에 따르면 Epic과 그 서비스 제공업체는 미국 등 운영 국가에서 데이터를 처리할 수 있습니다.",
+    "floodIntro": "거실에 물이 찼는데 탁자 위엔 유리항아리 하나. 창밖으로 물을 퍼내고, 대걸레를 짜고, 염력으로 물덩이를 날려 보세요. 서울의 침수 현장 21곳에서 물을 빼는 3D 물리 액션 게임입니다. 혼자 플레이하거나 온라인에서 최대 8명이 힘을 합쳐 보세요.",
+    "floodAction": "3D 물리 액션",
+    "floodSingle": "싱글플레이",
+    "floodCaptions": [
+      "무지개가 보이는 침수된 거실",
+      "수영장의 물구슬",
+      "친구들과 온라인 협동",
+      "PC방에서 블랙홀로 물 빼기",
+      "물에 잠긴 교실",
+      "반지하의 뉴스 방송",
+      "찜질방에서 물 퍼내기",
+      "게임 속 스마트폰"
+    ],
+    "floodCover": "flood-cover-koreana.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-koreana.webp",
+      "flood-5-common.webp",
+      "flood-6-koreana.webp",
+      "flood-7-common.webp",
+      "flood-8-koreana.webp"
+    ]
   },
   "en": {
     "name": "English",
@@ -96,9 +120,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "english",
     "retentionHeading": "Retention and deletion",
-    "pageTitle": "SoulSeoul | Seoul Zombie City",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Privacy policy | SoulSeoul · Steam PC",
-    "description": "Discover Seoul Zombie City from indie studio SoulSeoul. View screenshots, find the game on Steam, or contact us for support.",
+    "description": "Explore Seoul Flood City and Seoul Zombie City from indie studio SoulSeoul. Browse screenshots, visit each Steam store page, and get support.",
     "ogLocale": "en_US",
     "steamPolicy": "Both games save progress and settings on your PC without a separate SoulSeoul account. When connected to Steam, achievements are recorded on your Steam account. If Steam Cloud is enabled, designated save files may sync to Valve’s servers.",
     "localPolicy": "Local files can remain until you overwrite or delete them in the game or on your PC. Deleting them does not automatically erase all Steam or Epic records. Valve handles Steam accounts, purchases, payments, cloud saves and other platform records. Use your Steam account settings or Steam Support for controls and deletion requests.",
@@ -116,7 +140,31 @@ window.SoulSeoulLanguages = {
     "metrics": "To provide the service, Epic processes random session IDs, API call counts, latency, HTTP and internal status codes through the EOS SDK.",
     "retention": "Epic may log the source IP of EOS requests and states that it keeps these logs for 30 days. This period does not apply across all identifiers or records. Other retention periods may vary with the data, service needs and legal requirements.",
     "request": "To request access, correction, deletion or restriction of processing, email the game title and your request to the address below. We may need further details to locate EOS records. After verifying the requester and records, SoulSeoul will explain what can be done through Epic and how. Do not send passwords or verification codes.",
-    "international": "Epic’s terms allow Epic and its providers to process data in the US and other countries where they operate."
+    "international": "Epic’s terms allow Epic and its providers to process data in the US and other countries where they operate.",
+    "floodIntro": "Your living room is flooded. Scoop water out the window with a glass jar, wring out a mop or send a ball of water flying with telekinesis. Drain 21 flooded locations across Seoul in this physics-based 3D action game. Play solo or online in teams of up to 8.",
+    "floodAction": "3D physics action",
+    "floodSingle": "Single-player",
+    "floodCaptions": [
+      "A rainbow over the flooded living room",
+      "A water orb at the pool",
+      "Online co-op with friends",
+      "Draining a PC café with a black hole",
+      "A flooded classroom",
+      "The news in a semi-basement apartment",
+      "Bailing out a Korean sauna",
+      "The in-game phone"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-english.webp",
+      "flood-5-common.webp",
+      "flood-6-english.webp",
+      "flood-7-common.webp",
+      "flood-8-english.webp"
+    ]
   },
   "ja": {
     "name": "日本語",
@@ -155,9 +203,9 @@ window.SoulSeoulLanguages = {
     "cover": "ja",
     "steamCode": "japanese",
     "retentionHeading": "保存と削除",
-    "pageTitle": "SoulSeoul | ソウル・ゾンビ・シティ · サポート",
+    "pageTitle": "SoulSeoul | ソウル・水びたし・シティ · ソウル・ゾンビ・シティ",
     "policyTitle": "プライバシーポリシー | SoulSeoul · Steam PC",
-    "description": "インディーゲームスタジオSoulSeoulの公式サイトです。『ソウル・ゾンビ・シティ』の紹介やスクリーンショット、Steamストア、サポート窓口をご案内します。",
+    "description": "ソウルの日常を冒険に変えるインディーゲームスタジオ · ソウル・水びたし・シティ · ソウル・ゾンビ・シティ · スクリーンショット · Steam · サポート",
     "ogLocale": "ja_JP",
     "steamPolicy": "両作品とも進行状況と設定をPCに保存し、SoulSeoul独自のアカウントは不要です。Steam接続時には実績がSteamアカウントに記録されます。Steam Cloudを有効にすると、対象のセーブファイルがValveのサーバーに同期されることがあります。",
     "localPolicy": "ローカルデータはゲーム内またはPC上で上書き・削除するまで残ることがあります。削除してもSteamやEpicの記録がすべて自動的に消えるわけではありません。Steamアカウント、購入、決済、クラウドなどの記録はValveが扱います。設定や削除依頼にはSteamのアカウント設定やサポートをご利用ください。",
@@ -175,7 +223,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Epicはサービス提供のため、EOS SDKを通じてランダムなセッションID、API呼び出し回数、遅延、HTTPと内部のステータスコードを処理します。",
     "retention": "EpicはEOSリクエストの送信元IPを記録することがあり、そのログの保存期間は30日としています。この期間は他の識別子や記録すべてに適用されません。その他の保存期間はデータの種類、運用上の必要性、法令により異なります。",
     "request": "開示、訂正、削除、利用停止をご希望の場合は、ゲーム名とご要望を下記までお知らせください。EOSの記録を特定するため追加情報をお願いする場合があります。SoulSeoulがご本人と対象記録を確認し、Epicを通じて対応できる範囲と手順をご案内します。パスワードや認証コードは送らないでください。",
-    "international": "Epicの規約では、Epicとそのサービス提供者が米国などの事業運営国でデータを処理する場合があります。"
+    "international": "Epicの規約では、Epicとそのサービス提供者が米国などの事業運営国でデータを処理する場合があります。",
+    "floodIntro": "リビングが水びたし！ ガラス瓶で水をくみ、モップを絞り、念力で水の塊を窓の外へ放り投げよう。ソウル市内の浸水現場は全21か所。ソロプレイと最大8人のオンライン協力プレイに対応した3D物理アクションゲームです。",
+    "floodAction": "3D物理アクション",
+    "floodSingle": "シングルプレイ",
+    "floodCaptions": [
+      "虹が見える水びたしのリビング",
+      "プールの水の球",
+      "仲間とオンライン協力プレイ",
+      "ネットカフェでブラックホールを使って排水",
+      "水に浸かった教室",
+      "半地下の部屋で流れるニュース",
+      "チムジルバンで水をくみ出す",
+      "ゲーム内のスマートフォン"
+    ],
+    "floodCover": "flood-cover-japanese.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-japanese.webp",
+      "flood-5-common.webp",
+      "flood-6-japanese.webp",
+      "flood-7-common.webp",
+      "flood-8-japanese.webp"
+    ]
   },
   "zh-CN": {
     "name": "简体中文",
@@ -214,9 +286,9 @@ window.SoulSeoulLanguages = {
     "cover": "zh-CN",
     "steamCode": "schinese",
     "retentionHeading": "保留与删除",
-    "pageTitle": "SoulSeoul | 首尔丧尸城 · 客户支持",
+    "pageTitle": "SoulSeoul | 首尔水漫城 · 首尔丧尸城",
     "policyTitle": "隐私政策 | SoulSeoul · Steam PC",
-    "description": "欢迎来到独立游戏工作室 SoulSeoul 的官方网站。了解《首尔丧尸城》，浏览游戏截图，前往 Steam 商店或联系客服。",
+    "description": "把首尔的日常变成冒险的独立游戏工作室 · 首尔水漫城 · 首尔丧尸城 · 游戏截图 · Steam · 客户支持",
     "ogLocale": "zh_CN",
     "steamPolicy": "两款游戏都将进度和设置保存在电脑上，无需另行注册 SoulSeoul 账号。连接 Steam 后，成就会记入 Steam 账号。启用 Steam 云后，指定的存档文件可能会同步至 Valve 服务器。",
     "localPolicy": "本地记录可保留至您在游戏内或电脑上覆盖或删除文件。删除本地文件不会自动清除 Steam 或 Epic 的全部记录。Valve 处理 Steam 账号、购买、支付、云存档等平台记录。您可通过 Steam 账号设置或客服管理相关设置并申请删除。",
@@ -234,7 +306,31 @@ window.SoulSeoulLanguages = {
     "metrics": "为提供服务，Epic 通过 EOS SDK 处理随机会话 ID、API 调用次数、延迟、HTTP 及内部状态代码。",
     "retention": "Epic 可能记录 EOS 请求的来源 IP，并说明此类日志保留 30 天。该期限不统一适用于其他标识符或记录。其他数据的保留期限可能因数据类型、服务需要及法律要求而异。",
     "request": "如需查阅、更正、删除或限制处理，请将游戏名称和请求发送至下方邮箱。查找 EOS 记录可能需要补充信息。SoulSeoul 会核实请求人及相关记录，再说明可通过 Epic 处理的范围和步骤。请勿发送密码或验证码。",
-    "international": "根据 Epic 的条款，Epic 及其服务提供商可能在美国等业务所在国处理数据。"
+    "international": "根据 Epic 的条款，Epic 及其服务提供商可能在美国等业务所在国处理数据。",
+    "floodIntro": "客厅进水了！用玻璃罐舀水往窗外泼，拧干拖把，或是用念力把大水球抛出去。独自出马或与伙伴在线合作，清除首尔 21 个地点的积水。这款 3D 物理动作游戏最多支持 8 人联机。",
+    "floodAction": "3D 物理动作",
+    "floodSingle": "单人",
+    "floodCaptions": [
+      "客厅积水与窗外的彩虹",
+      "游泳池里的水球",
+      "与好友在线合作",
+      "用黑洞排出网吧积水",
+      "被淹的教室",
+      "半地下室里的新闻播报",
+      "在汗蒸房舀水",
+      "游戏内的智能手机"
+    ],
+    "floodCover": "flood-cover-schinese.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-schinese.webp",
+      "flood-5-common.webp",
+      "flood-6-schinese.webp",
+      "flood-7-common.webp",
+      "flood-8-schinese.webp"
+    ]
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -273,9 +369,9 @@ window.SoulSeoulLanguages = {
     "cover": "zh-TW",
     "steamCode": "tchinese",
     "retentionHeading": "保留與刪除",
-    "pageTitle": "SoulSeoul | 首爾殭屍城 · 客服支援",
+    "pageTitle": "SoulSeoul | 首爾水漫城 · 首爾殭屍城",
     "policyTitle": "隱私權政策 | SoulSeoul · Steam PC",
-    "description": "歡迎來到獨立遊戲工作室 SoulSeoul 的官方網站。探索《首爾殭屍城》、瀏覽遊戲擷圖、前往 Steam 商店或聯絡客服。",
+    "description": "將首爾日常化為冒險的獨立遊戲工作室 · 首爾水漫城 · 首爾殭屍城 · 遊戲擷圖 · Steam · 客服支援",
     "ogLocale": "zh_TW",
     "steamPolicy": "兩款遊戲都會將進度和設定儲存在電腦上，無須另行註冊 SoulSeoul 帳號。連線至 Steam 後，成就會記錄在 Steam 帳號中。啟用 Steam 雲端後，指定存檔可能會同步到 Valve 伺服器。",
     "localPolicy": "本機紀錄可能會保留至您在遊戲內或電腦上覆寫或刪除檔案為止。刪除本機檔案不會自動清除 Steam 或 Epic 的所有紀錄。Valve 處理 Steam 帳號、購買、付款、雲端存檔等平台紀錄。您可透過 Steam 帳號設定或客服管理設定及申請刪除。",
@@ -293,7 +389,31 @@ window.SoulSeoulLanguages = {
     "metrics": "為提供服務，Epic 透過 EOS SDK 處理隨機工作階段 ID、API 呼叫次數、延遲時間、HTTP 和內部狀態碼。",
     "retention": "Epic 可能記錄 EOS 請求的來源 IP，並說明這類日誌保存 30 天。該期限不一律適用於其他識別碼或紀錄。其他資料的保存期限會因資料類型、服務需求和法律規定而異。",
     "request": "若要查閱、更正、刪除或限制處理，請將遊戲名稱和請求寄至下方信箱。查找 EOS 紀錄可能需要補充資料。SoulSeoul 會確認申請人與相關紀錄，再告知可透過 Epic 處理的範圍及步驟。請勿傳送密碼或驗證碼。",
-    "international": "依 Epic 條款，Epic 與其服務提供者可能在美國等營運所在國處理資料。"
+    "international": "依 Epic 條款，Epic 與其服務提供者可能在美國等營運所在國處理資料。",
+    "floodIntro": "客廳淹水啦！用玻璃罐舀水往窗外潑、擰乾拖把，或用念力把大水球拋出去。這款 3D 物理動作遊戲可以單人遊玩，也支援最多 8 人連線合作。一起排掉首爾 21 處的積水吧！",
+    "floodAction": "3D 物理動作",
+    "floodSingle": "單人",
+    "floodCaptions": [
+      "客廳積水與窗外的彩虹",
+      "游泳池裡的水球",
+      "和好友線上合作",
+      "用黑洞排出網咖積水",
+      "淹水的教室",
+      "半地下室裡的新聞播報",
+      "在汗蒸幕舀水",
+      "遊戲中的智慧型手機"
+    ],
+    "floodCover": "flood-cover-tchinese.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-tchinese.webp",
+      "flood-5-common.webp",
+      "flood-6-tchinese.webp",
+      "flood-7-common.webp",
+      "flood-8-tchinese.webp"
+    ]
   },
   "fr": {
     "name": "Français",
@@ -332,9 +452,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "french",
     "retentionHeading": "Conservation et suppression",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Assistance",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Politique de confidentialité | SoulSeoul · Steam PC",
-    "description": "Découvrez Seoul Zombie City, un jeu du studio indépendant SoulSeoul. Consultez les captures d’écran, retrouvez le jeu sur Steam ou contactez notre assistance.",
+    "description": "Un studio indépendant qui transforme le quotidien de Séoul en aventure · Seoul Flood City · Seoul Zombie City · Captures d’écran · Steam · Assistance",
     "ogLocale": "fr_FR",
     "steamPolicy": "Les deux jeux enregistrent votre progression et vos réglages sur votre PC sans compte SoulSeoul distinct. Une fois connecté à Steam, vous y débloquez des succès. Si Steam Cloud est activé, les sauvegardes concernées peuvent être synchronisées avec les serveurs de Valve.",
     "localPolicy": "Les fichiers locaux peuvent rester sur le PC jusqu’à leur remplacement ou suppression. Leur suppression n’efface pas automatiquement toutes les données Steam ou Epic. Valve gère le compte Steam, les achats, les paiements et le stockage en ligne. Pour gérer ces données ou demander leur suppression, utilisez les paramètres du compte ou le support Steam.",
@@ -352,7 +472,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Pour fournir le service, Epic traite via le SDK EOS un identifiant aléatoire de session, le nombre d’appels API, la latence et les codes d’état HTTP et internes.",
     "retention": "Epic peut journaliser l’IP source des requêtes EOS et indique conserver ces journaux 30 jours. Cette durée ne vaut pas pour tous les identifiants et données. Les autres durées peuvent varier selon les données, les besoins du service et la loi.",
     "request": "Pour demander l’accès, la rectification, l’effacement ou la limitation du traitement, écrivez ci-dessous en indiquant le jeu et votre demande. Des précisions peuvent être nécessaires pour retrouver les données EOS. Après vérification de votre identité et des données concernées, SoulSeoul précisera les démarches possibles auprès d’Epic. N’envoyez ni mot de passe ni code de vérification.",
-    "international": "Les conditions d’Epic prévoient un traitement par Epic et ses prestataires aux États-Unis et dans les autres pays où ils opèrent."
+    "international": "Les conditions d’Epic prévoient un traitement par Epic et ses prestataires aux États-Unis et dans les autres pays où ils opèrent.",
+    "floodIntro": "Le salon est inondé ! Écopez avec un bocal en verre, essorez le balai à franges ou projetez une boule d’eau par la fenêtre grâce à la télékinésie. Dans ce jeu d’action en 3D, exploitez la physique de l’eau dans 21 lieux de Séoul. Jouez en solo ou jusqu’à 8 en ligne.",
+    "floodAction": "Action et physique 3D",
+    "floodSingle": "Solo",
+    "floodCaptions": [
+      "Un arc-en-ciel depuis le salon inondé",
+      "Une sphère d’eau à la piscine",
+      "Coopération en ligne entre amis",
+      "Vider un cybercafé avec un trou noir",
+      "La salle de classe inondée",
+      "Le journal télévisé au demi-sous-sol",
+      "Écoper dans un sauna coréen",
+      "Le téléphone du jeu"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-french.webp",
+      "flood-5-common.webp",
+      "flood-6-french.webp",
+      "flood-7-common.webp",
+      "flood-8-french.webp"
+    ]
   },
   "de": {
     "name": "Deutsch",
@@ -391,9 +535,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "german",
     "retentionHeading": "Aufbewahrung und Löschung",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Datenschutzerklärung | SoulSeoul · Steam PC",
-    "description": "Entdecke Seoul Zombie City vom Indie-Studio SoulSeoul. Hier findest du Screenshots, die Steam-Seite und Kontakt zu unserem Support.",
+    "description": "Ein Indie-Studio, das den Alltag in Seoul zum Abenteuer macht · Seoul Flood City · Seoul Zombie City · Screenshots · Steam · Support",
     "ogLocale": "de_DE",
     "steamPolicy": "Beide Spiele speichern Fortschritt und Einstellungen auf deinem PC. Ein eigenes SoulSeoul-Konto ist nicht erforderlich. Bei einer Steam-Verbindung werden Erfolge in deinem Steam-Konto gespeichert. Ist Steam Cloud aktiviert, können ausgewählte Spielstände mit den Servern von Valve synchronisiert werden.",
     "localPolicy": "Lokale Dateien können bestehen bleiben, bis du sie überschreibst oder löschst. Das Löschen entfernt nicht automatisch alle Daten bei Steam oder Epic. Valve verarbeitet Konten, Käufe, Zahlungen und Cloud-Daten auf Steam. Nutze die Kontoeinstellungen oder den Steam-Support für die Verwaltung und Löschanfragen.",
@@ -411,7 +555,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Für den Dienst verarbeitet Epic über das EOS-SDK zufällige Sitzungskennungen, die Anzahl der API-Aufrufe, Latenz sowie HTTP- und interne Statuscodes.",
     "retention": "Epic kann Quell-IP-Adressen von EOS-Anfragen protokollieren und gibt für diese Protokolle 30 Tage an. Diese Frist gilt nicht pauschal für alle Kennungen und Aufzeichnungen. Andere Fristen können je nach Datenart, Betriebsbedarf und Rechtslage variieren.",
     "request": "Für Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung sende uns unten den Spieltitel und dein Anliegen. Zum Auffinden von EOS-Daten können weitere Angaben nötig sein. Nach Prüfung deiner Identität und der Datensätze erläutert SoulSeoul die Möglichkeiten und Schritte bei Epic. Sende keine Passwörter oder Bestätigungscodes.",
-    "international": "Laut Epic können Epic und seine Dienstleister Daten in den USA und weiteren Betriebsländern verarbeiten."
+    "international": "Laut Epic können Epic und seine Dienstleister Daten in den USA und weiteren Betriebsländern verarbeiten.",
+    "floodIntro": "Dein Wohnzimmer steht unter Wasser! Schöpf das Wasser mit einem Glasgefäß, wring den Wischmopp aus oder schleuder per Telekinese eine Wasserkugel aus dem Fenster. In diesem physikbasierten 3D-Actionspiel warten 21 Orte in Seoul auf dich. Spiel allein oder online in Teams von bis zu 8 Personen.",
+    "floodAction": "3D-Physik-Action",
+    "floodSingle": "Einzelspieler",
+    "floodCaptions": [
+      "Regenbogen vor dem überfluteten Wohnzimmer",
+      "Eine Wasserkugel im Schwimmbad",
+      "Online-Koop mit Freunden",
+      "Ein schwarzes Loch entwässert das Internetcafé",
+      "Das überflutete Klassenzimmer",
+      "Nachrichten in der Souterrainwohnung",
+      "Wasser schöpfen in der koreanischen Sauna",
+      "Das Smartphone im Spiel"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-german.webp",
+      "flood-5-common.webp",
+      "flood-6-german.webp",
+      "flood-7-common.webp",
+      "flood-8-german.webp"
+    ]
   },
   "es": {
     "name": "Español (España)",
@@ -450,9 +618,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "spanish",
     "retentionHeading": "Conservación y eliminación",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Soporte",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Política de privacidad | SoulSeoul · Steam PC",
-    "description": "Descubre Seoul Zombie City, del estudio indie SoulSeoul. Consulta las capturas de pantalla, visita la tienda de Steam o contacta con nuestro equipo de soporte.",
+    "description": "Un estudio indie que convierte la vida diaria de Seúl en una aventura · Seoul Flood City · Seoul Zombie City · Capturas de pantalla · Steam · Soporte",
     "ogLocale": "es_ES",
     "steamPolicy": "Ambos juegos guardan el progreso y los ajustes en el PC sin necesidad de una cuenta de SoulSeoul. Al conectarte a Steam, los logros se registran en tu cuenta. Si activas Steam Cloud, los archivos de guardado seleccionados pueden sincronizarse con los servidores de Valve.",
     "localPolicy": "Los archivos locales pueden permanecer hasta que los sobrescribas o elimines. Borrarlos no elimina automáticamente todos los registros de Steam o Epic. Valve gestiona cuentas, compras, pagos y datos en la nube de Steam. Usa los ajustes de tu cuenta o el soporte de Steam para gestionarlos o solicitar su eliminación.",
@@ -470,7 +638,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Para prestar el servicio, Epic procesa mediante el SDK de EOS un ID de sesión aleatorio, el número de llamadas a la API, la latencia y los códigos de estado HTTP e internos.",
     "retention": "Epic puede registrar la IP de origen de las solicitudes a EOS e indica que conserva esos registros durante 30 días. Este plazo no se aplica a todos los identificadores y registros. Otros plazos dependen de los datos, las necesidades del servicio y la ley.",
     "request": "Para solicitar acceso, rectificación, supresión o limitación del tratamiento, envíanos el título del juego y tu solicitud al correo indicado. Podemos necesitar más datos para localizar los registros de EOS. Tras verificar al solicitante y los registros, SoulSeoul explicará las gestiones posibles ante Epic. No envíes contraseñas ni códigos de verificación.",
-    "international": "Según sus condiciones, Epic y sus proveedores pueden tratar datos en EE. UU. y otros países donde operan."
+    "international": "Según sus condiciones, Epic y sus proveedores pueden tratar datos en EE. UU. y otros países donde operan.",
+    "floodIntro": "¡Se ha inundado el salón! Achica agua con un tarro de cristal, escurre la fregona o lanza bolas de agua por la ventana con la mente. En este juego de acción en 3D, aprovecha la física del agua para desaguar 21 lugares de Seúl. Juega a solas o en línea en equipos de hasta 8 personas.",
+    "floodAction": "Acción y física 3D",
+    "floodSingle": "Un jugador",
+    "floodCaptions": [
+      "Un arcoíris desde el salón inundado",
+      "Una esfera de agua en la piscina",
+      "Cooperativo en línea con amigos",
+      "Un agujero negro para vaciar el cibercafé",
+      "El aula inundada",
+      "El telediario en el semisótano",
+      "Achicando agua en la sauna coreana",
+      "El móvil del juego"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-spanish.webp",
+      "flood-5-common.webp",
+      "flood-6-spanish.webp",
+      "flood-7-common.webp",
+      "flood-8-spanish.webp"
+    ]
   },
   "es-419": {
     "name": "Español (Latinoamérica)",
@@ -509,9 +701,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "latam",
     "retentionHeading": "Conservación y eliminación",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Soporte",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Política de privacidad | SoulSeoul · Steam PC",
-    "description": "Conoce Seoul Zombie City, del estudio indie SoulSeoul. Mira las capturas de pantalla, visita la tienda de Steam o comunícate con nuestro equipo de soporte.",
+    "description": "Un estudio indie que transforma el día a día de Seúl en una aventura · Seoul Flood City · Seoul Zombie City · Capturas de pantalla · Steam · Soporte",
     "ogLocale": "es_MX",
     "steamPolicy": "Ambos juegos guardan el progreso y la configuración en tu PC sin que tengas que crear una cuenta de SoulSeoul. Cuando te conectas a Steam, los logros se registran en tu cuenta. Si activas Steam Cloud, las partidas seleccionadas pueden sincronizarse con los servidores de Valve.",
     "localPolicy": "Los archivos locales pueden permanecer hasta que los reemplaces o elimines. Borrarlos no elimina automáticamente todos los datos de Steam o Epic. Valve administra las cuentas, compras, pagos y datos en la nube de Steam. Usa la configuración de la cuenta o el soporte de Steam para gestionarlos o solicitar su eliminación.",
@@ -529,7 +721,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Para brindar el servicio, Epic procesa mediante el SDK de EOS un ID aleatorio de sesión, el número de llamadas a la API, la latencia y los códigos de estado HTTP e internos.",
     "retention": "Epic puede registrar la IP de origen de las solicitudes a EOS e indica que conserva esos registros por 30 días. Ese plazo no se aplica a todos los identificadores y registros. Otros plazos dependen de los datos, las necesidades del servicio y la ley.",
     "request": "Para solicitar acceso, corrección, eliminación o limitación del tratamiento, envía el título del juego y tu solicitud al correo de abajo. Podemos necesitar más datos para localizar los registros de EOS. Tras verificar al solicitante y los registros, SoulSeoul explicará qué se puede gestionar con Epic y cómo hacerlo. No envíes contraseñas ni códigos de verificación.",
-    "international": "Según sus condiciones, Epic y sus proveedores pueden procesar datos en EE. UU. y otros países donde operan."
+    "international": "Según sus condiciones, Epic y sus proveedores pueden procesar datos en EE. UU. y otros países donde operan.",
+    "floodIntro": "¡Se inundó la sala! Saca el agua con un frasco de vidrio, exprime el trapeador o lanza bolas de agua por la ventana con la mente. En este juego de acción en 3D, usa la física del agua a tu favor en 21 lugares de Seúl. Juega por tu cuenta o en línea en equipos de hasta 8 personas.",
+    "floodAction": "Acción y física 3D",
+    "floodSingle": "Un jugador",
+    "floodCaptions": [
+      "Un arcoíris desde la sala inundada",
+      "Una esfera de agua en la piscina",
+      "Cooperativo en línea con amigos",
+      "Un agujero negro para drenar el cibercafé",
+      "El salón de clases inundado",
+      "Las noticias en el semisótano",
+      "Sacando agua en la sauna coreana",
+      "El celular del juego"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-spanish.webp",
+      "flood-5-common.webp",
+      "flood-6-latam.webp",
+      "flood-7-common.webp",
+      "flood-8-latam.webp"
+    ]
   },
   "pt": {
     "name": "Português (Portugal)",
@@ -568,9 +784,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "portuguese",
     "retentionHeading": "Conservação e eliminação",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Apoio",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Política de privacidade | SoulSeoul · Steam PC",
-    "description": "Descobre Seoul Zombie City, do estúdio independente SoulSeoul. Vê as capturas de ecrã, visita a loja Steam ou contacta a nossa equipa de apoio.",
+    "description": "Um estúdio independente que transforma o dia a dia de Seul numa aventura · Seoul Flood City · Seoul Zombie City · Capturas de ecrã · Steam · Apoio",
     "ogLocale": "pt_PT",
     "steamPolicy": "Ambos os jogos guardam o progresso e as definições no PC sem exigir uma conta da SoulSeoul. Com ligação ao Steam, as proezas ficam registadas na tua conta. Se ativares a Steam Cloud, os ficheiros de progresso selecionados podem ser sincronizados com os servidores da Valve.",
     "localPolicy": "Os ficheiros locais podem permanecer até os substituíres ou apagares. Apagá-los não elimina automaticamente todos os registos do Steam ou da Epic. A Valve gere contas, compras, pagamentos e dados na nuvem do Steam. Usa as definições da conta ou o Suporte Steam para os gerir ou pedir a eliminação.",
@@ -588,7 +804,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Para prestar o serviço, a Epic trata via SDK EOS identificadores aleatórios de sessão, contagem de chamadas à API, latência e códigos de estado HTTP e internos.",
     "retention": "A Epic pode registar o IP de origem dos pedidos EOS e indica que guarda estes registos por 30 dias. Este prazo não se aplica a todos os identificadores e registos. Outros prazos dependem dos dados, das necessidades do serviço e da lei.",
     "request": "Para pedir acesso, retificação, apagamento ou limitação do tratamento, envia o título do jogo e o pedido para o e-mail abaixo. Podemos precisar de mais dados para localizar os registos EOS. Após verificar o requerente e os registos, a SoulSeoul explicará os procedimentos possíveis junto da Epic. Não envies palavras-passe nem códigos de verificação.",
-    "international": "Segundo os seus termos, a Epic e os seus prestadores podem tratar dados nos EUA e noutros países onde operam."
+    "international": "Segundo os seus termos, a Epic e os seus prestadores podem tratar dados nos EUA e noutros países onde operam.",
+    "floodIntro": "A sala está inundada! Tira a água com um frasco de vidro, torce o esfregão ou lança uma bola de água pela janela com a força da mente. Explora a física da água neste jogo de ação em 3D com 21 locais em Seul. Joga a solo ou online em equipas de até 8 pessoas.",
+    "floodAction": "Ação e física 3D",
+    "floodSingle": "Um jogador",
+    "floodCaptions": [
+      "Um arco-íris visto da sala inundada",
+      "Uma esfera de água na piscina",
+      "Cooperação online com amigos",
+      "Esvaziar o cibercafé com um buraco negro",
+      "A sala de aula inundada",
+      "O telejornal na semicave",
+      "Tirar água da sauna coreana",
+      "O telemóvel do jogo"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-portuguese.webp",
+      "flood-5-common.webp",
+      "flood-6-portuguese.webp",
+      "flood-7-common.webp",
+      "flood-8-portuguese.webp"
+    ]
   },
   "pt-BR": {
     "name": "Português (Brasil)",
@@ -627,9 +867,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "brazilian",
     "retentionHeading": "Retenção e exclusão",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Suporte",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Política de privacidade | SoulSeoul · Steam PC",
-    "description": "Conheça Seoul Zombie City, do estúdio indie SoulSeoul. Veja as capturas de tela, acesse a loja Steam ou fale com nossa equipe de suporte.",
+    "description": "Um estúdio indie que transforma o cotidiano de Seul em aventura · Seoul Flood City · Seoul Zombie City · Capturas de tela · Steam · Suporte",
     "ogLocale": "pt_BR",
     "steamPolicy": "Os dois jogos salvam o progresso e as configurações no PC sem exigir uma conta da SoulSeoul. Quando você se conecta ao Steam, as conquistas ficam registradas na sua conta. Com o Steam Cloud ativado, os arquivos de progresso selecionados podem ser sincronizados com os servidores da Valve.",
     "localPolicy": "Os arquivos locais podem permanecer até que você os substitua ou exclua. A exclusão não apaga automaticamente todos os registros do Steam ou da Epic. A Valve gerencia contas, compras, pagamentos e dados na nuvem do Steam. Use as configurações da conta ou o Suporte Steam para gerenciar esses dados ou solicitar a exclusão.",
@@ -647,7 +887,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Para fornecer o serviço, a Epic processa pelo SDK do EOS IDs aleatórios de sessão, número de chamadas à API, latência e códigos de status HTTP e internos.",
     "retention": "A Epic pode registrar o IP de origem das solicitações ao EOS e informa que mantém esses registros por 30 dias. Esse prazo não se aplica a todos os identificadores e registros. Outros prazos dependem dos dados, das necessidades do serviço e da lei.",
     "request": "Para solicitar acesso, correção, exclusão ou restrição do tratamento, envie o nome do jogo e o pedido ao e-mail abaixo. Podemos precisar de dados adicionais para localizar registros do EOS. Após verificar o solicitante e os registros, a SoulSeoul explicará o que pode ser feito junto à Epic e como proceder. Não envie senhas nem códigos de verificação.",
-    "international": "Os termos da Epic permitem que ela e seus prestadores processem dados nos EUA e em outros países onde operam."
+    "international": "Os termos da Epic permitem que ela e seus prestadores processem dados nos EUA e em outros países onde operam.",
+    "floodIntro": "A sala alagou! Tire a água com um pote de vidro, torça o esfregão ou lance uma bola de água pela janela com a força da mente. Encare 21 locais alagados em Seul neste jogo de ação 3D que explora a física da água. Jogue por conta própria ou online em equipes de até 8 pessoas.",
+    "floodAction": "Ação e física 3D",
+    "floodSingle": "Um jogador",
+    "floodCaptions": [
+      "Um arco-íris visto da sala alagada",
+      "Uma esfera de água na piscina",
+      "Cooperação online com amigos",
+      "Drenando a lan house com um buraco negro",
+      "A sala de aula alagada",
+      "O noticiário no semiporão",
+      "Tirando água da sauna coreana",
+      "O celular do jogo"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-brazilian.webp",
+      "flood-5-common.webp",
+      "flood-6-brazilian.webp",
+      "flood-7-common.webp",
+      "flood-8-brazilian.webp"
+    ]
   },
   "it": {
     "name": "Italiano",
@@ -686,9 +950,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "italian",
     "retentionHeading": "Conservazione ed eliminazione",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Assistenza",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Informativa sulla privacy | SoulSeoul · Steam PC",
-    "description": "Scopri Seoul Zombie City, il gioco dello studio indipendente SoulSeoul. Guarda gli screenshot, visita il negozio di Steam o contatta l’assistenza.",
+    "description": "Uno studio indie che trasforma la vita quotidiana di Seul in avventura · Seoul Flood City · Seoul Zombie City · Screenshot · Steam · Assistenza",
     "ogLocale": "it_IT",
     "steamPolicy": "Entrambi i giochi salvano progressi e impostazioni sul PC senza richiedere un account SoulSeoul. Quando sei connesso a Steam, i risultati vengono registrati sul tuo account. Se Steam Cloud è attivo, i file di salvataggio previsti possono essere sincronizzati con i server di Valve.",
     "localPolicy": "I file locali possono rimanere sul PC finché non li sovrascrivi o elimini. Eliminarli non cancella automaticamente tutti i dati di Steam o Epic. Valve gestisce gli account Steam, gli acquisti, i pagamenti e i dati nel cloud. Per le impostazioni e le richieste di cancellazione usa il tuo account o l’assistenza di Steam.",
@@ -706,7 +970,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Per fornire il servizio, Epic tratta tramite l’SDK EOS ID casuali di sessione, conteggio delle chiamate API, latenza e codici di stato HTTP e interni.",
     "retention": "Epic può registrare l’IP di origine delle richieste EOS e dichiara di conservare questi log per 30 giorni. Il termine non si applica a tutti gli identificatori e registri. Altri periodi dipendono dai dati, dalle esigenze del servizio e dalla legge.",
     "request": "Per chiedere accesso, rettifica, cancellazione o limitazione del trattamento, invia il titolo e la richiesta all’indirizzo sotto. Potrebbero servire dettagli per trovare i dati EOS. Dopo aver verificato il richiedente e i dati, SoulSeoul spiegherà le procedure disponibili tramite Epic. Non inviare password o codici di verifica.",
-    "international": "Secondo i termini di Epic, Epic e i suoi fornitori possono trattare i dati negli Stati Uniti e negli altri paesi in cui operano."
+    "international": "Secondo i termini di Epic, Epic e i suoi fornitori possono trattare i dati negli Stati Uniti e negli altri paesi in cui operano.",
+    "floodIntro": "Il soggiorno è allagato! Raccogli l’acqua con un barattolo di vetro, strizza il mocio o lancia una sfera d’acqua dalla finestra col pensiero. In questo gioco d’azione 3D basato sulla fisica ti aspettano 21 luoghi a Seul. Gioca in solitaria o online in squadre fino a 8 persone.",
+    "floodAction": "Azione e fisica 3D",
+    "floodSingle": "Giocatore singolo",
+    "floodCaptions": [
+      "Un arcobaleno dal salotto allagato",
+      "Una sfera d’acqua in piscina",
+      "Cooperativa online con gli amici",
+      "Svuotare un internet café con un buco nero",
+      "L’aula allagata",
+      "Il telegiornale nel seminterrato",
+      "Svuotare una sauna coreana",
+      "Lo smartphone del gioco"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-italian.webp",
+      "flood-5-common.webp",
+      "flood-6-italian.webp",
+      "flood-7-common.webp",
+      "flood-8-italian.webp"
+    ]
   },
   "nl": {
     "name": "Nederlands",
@@ -745,9 +1033,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "dutch",
     "retentionHeading": "Bewaartermijn en verwijdering",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Privacybeleid | SoulSeoul · Steam PC",
-    "description": "Ontdek Seoul Zombie City van indiestudio SoulSeoul. Bekijk screenshots, bezoek de Steam-winkel of neem contact op met ons supportteam.",
+    "description": "Een indiestudio die het dagelijks leven in Seoul verandert in een avontuur · Seoul Flood City · Seoul Zombie City · Screenshots · Steam · Support",
     "ogLocale": "nl_NL",
     "steamPolicy": "Beide games bewaren je voortgang en instellingen op je PC zonder apart SoulSeoul-account. Als je verbinding hebt met Steam, worden prestaties op je account vastgelegd. Als Steam Cloud is ingeschakeld, kunnen de daarvoor bestemde bestanden met de servers van Valve worden gesynchroniseerd.",
     "localPolicy": "Lokale bestanden kunnen blijven staan tot je ze overschrijft of verwijdert. Verwijderen wist niet automatisch alle gegevens bij Steam of Epic. Valve beheert Steam-accounts, aankopen, betalingen en cloudgegevens. Gebruik je accountinstellingen of Steam Support voor beheer en verwijderingsverzoeken.",
@@ -765,7 +1053,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Om de dienst te leveren verwerkt Epic via de EOS SDK willekeurige sessie-ID’s, aantallen API-aanroepen, vertraging en HTTP- en interne statuscodes.",
     "retention": "Epic kan het bron-IP van EOS-verzoeken vastleggen en vermeldt dat het deze logs 30 dagen bewaart. Dit geldt niet voor alle ID’s of gegevens. Andere termijnen hangen af van de gegevens, de dienst en de wet.",
     "request": "Mail voor inzage, correctie, verwijdering of beperking van verwerking de gametitel en je verzoek naar onderstaand adres. Soms is meer informatie nodig om EOS-gegevens te vinden. Na controle van de aanvrager en gegevens legt SoulSeoul uit wat via Epic mogelijk is en hoe dat werkt. Stuur geen wachtwoorden of verificatiecodes.",
-    "international": "Volgens de voorwaarden kunnen Epic en zijn leveranciers gegevens verwerken in de VS en andere landen waar zij actief zijn."
+    "international": "Volgens de voorwaarden kunnen Epic en zijn leveranciers gegevens verwerken in de VS en andere landen waar zij actief zijn.",
+    "floodIntro": "De woonkamer staat blank! Schep water met een glazen pot, wring de dweil uit of slinger met telekinese een waterbol het raam uit. In deze 3D-actiegame draait alles om hoe water beweegt. Ga op 21 plekken in Seoul aan de slag, alleen of online met maximaal 8 spelers.",
+    "floodAction": "3D-actie met fysica",
+    "floodSingle": "Singleplayer",
+    "floodCaptions": [
+      "Een regenboog vanuit de ondergelopen woonkamer",
+      "Een waterbol bij het zwembad",
+      "Online samenspelen met vrienden",
+      "Een internetcafé leegpompen met een zwart gat",
+      "Een ondergelopen klaslokaal",
+      "Het nieuws in het souterrain",
+      "Water scheppen in een Koreaanse sauna",
+      "De telefoon in de game"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-dutch.webp",
+      "flood-5-common.webp",
+      "flood-6-dutch.webp",
+      "flood-7-common.webp",
+      "flood-8-dutch.webp"
+    ]
   },
   "da": {
     "name": "Dansk",
@@ -804,9 +1116,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "danish",
     "retentionHeading": "Opbevaring og sletning",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Privatlivspolitik | SoulSeoul · Steam PC",
-    "description": "Oplev Seoul Zombie City fra indiestudiet SoulSeoul. Se skærmbilleder, find spillet på Steam, eller kontakt vores support.",
+    "description": "Et indiestudie, der gør hverdagen i Seoul til et eventyr · Seoul Flood City · Seoul Zombie City · Skærmbilleder · Steam · Support",
     "ogLocale": "da_DK",
     "steamPolicy": "Begge spil gemmer fremskridt og indstillinger på din pc uden en særskilt SoulSeoul-konto. Når Steam er tilsluttet, registreres præstationer på din konto. Hvis Steam Cloud er slået til, kan udvalgte gemte spil synkroniseres med Valves servere.",
     "localPolicy": "Lokale filer kan blive på din pc, indtil du overskriver eller sletter dem. Sletning fjerner ikke automatisk alle oplysninger hos Steam eller Epic. Valve håndterer Steam-konti, køb, betalinger og clouddata. Brug kontoindstillingerne eller Steam Support til at administrere oplysninger eller anmode om sletning.",
@@ -824,7 +1136,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Epic behandler tilfældige sessions-id’er, antal API-kald, svartider samt HTTP- og interne statuskoder via EOS SDK for at levere tjenesten.",
     "retention": "Epic kan logge kilde-IP-adressen for EOS-anmodninger og oplyser, at disse logfiler gemmes i 30 dage. Fristen gælder ikke alle id’er og data. Andre perioder afhænger af data, driftsbehov og lovkrav.",
     "request": "Skriv spillets navn og dit ønske om indsigt, rettelse, sletning eller begrænsning af behandling til adressen nedenfor. Det kan kræve flere oplysninger at finde EOS-data. Efter kontrol af anmoder og data forklarer SoulSeoul mulighederne og processen via Epic. Send aldrig adgangskoder eller bekræftelseskoder.",
-    "international": "Epics vilkår giver Epic og leverandører mulighed for at behandle data i USA og andre lande, hvor de arbejder."
+    "international": "Epics vilkår giver Epic og leverandører mulighed for at behandle data i USA og andre lande, hvor de arbejder.",
+    "floodIntro": "Stuen er oversvømmet! Øs vand op med en glaskrukke, vrid moppen, eller slyng en vandkugle ud ad vinduet med tankens kraft. I dette 3D-actionspil handler det om vandets fysik. Få vandet væk fra 21 steder i Seoul. Spil alene eller online på hold med op til 8 spillere.",
+    "floodAction": "3D-fysik og action",
+    "floodSingle": "Enkeltspiller",
+    "floodCaptions": [
+      "Regnbuen fra den oversvømmede stue",
+      "En vandkugle i svømmehallen",
+      "Onlinespil med venner",
+      "Tøm en netcafé med et sort hul",
+      "Et oversvømmet klasseværelse",
+      "Nyheder i kælderlejligheden",
+      "Øs vand ud af en koreansk sauna",
+      "Telefonen i spillet"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-danish.webp",
+      "flood-5-common.webp",
+      "flood-6-danish.webp",
+      "flood-7-common.webp",
+      "flood-8-danish.webp"
+    ]
   },
   "sv": {
     "name": "Svenska",
@@ -863,9 +1199,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "swedish",
     "retentionHeading": "Lagring och radering",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Support",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Integritetspolicy | SoulSeoul · Steam PC",
-    "description": "Upptäck Seoul Zombie City från indiestudion SoulSeoul. Se skärmbilder, hitta spelet på Steam eller kontakta vår support.",
+    "description": "En indiestudio som gör vardagen i Seoul till ett äventyr · Seoul Flood City · Seoul Zombie City · Skärmbilder · Steam · Support",
     "ogLocale": "sv_SE",
     "steamPolicy": "Båda spelen sparar framsteg och inställningar på datorn utan att kräva ett separat SoulSeoul-konto. När du är ansluten till Steam registreras prestationer på kontot. Om Steam Cloud är aktiverat kan utvalda sparfiler synkroniseras med Valves servrar.",
     "localPolicy": "Lokala filer kan finnas kvar tills du skriver över eller raderar dem. Radering tar inte automatiskt bort alla uppgifter hos Steam eller Epic. Valve hanterar Steam-konton, köp, betalningar och molndata. Använd kontoinställningarna eller Steam-supporten för att hantera uppgifterna eller begära radering.",
@@ -883,7 +1219,31 @@ window.SoulSeoulLanguages = {
     "metrics": "För att tillhandahålla tjänsten behandlar Epic slumpmässiga sessions-id, antal API-anrop, fördröjning samt HTTP-koder och interna statuskoder via EOS SDK.",
     "retention": "Epic kan logga källans IP-adress för EOS-anrop och anger att dessa loggar sparas i 30 dagar. Detta gäller inte alla identifierare och poster. Övriga tider beror på uppgifterna, tjänstens behov och lagkrav.",
     "request": "Mejla speltiteln och din begäran om tillgång, rättelse, radering eller begränsning av behandlingen till adressen nedan. Ytterligare uppgifter kan behövas för att hitta EOS-poster. Efter kontroll av identitet och uppgifter förklarar SoulSeoul vad som kan göras via Epic och hur. Skicka inga lösenord eller verifieringskoder.",
-    "international": "Enligt Epics villkor kan Epic och dess leverantörer behandla data i USA och andra verksamhetsländer."
+    "international": "Enligt Epics villkor kan Epic och dess leverantörer behandla data i USA och andra verksamhetsländer.",
+    "floodIntro": "Vardagsrummet är översvämmat! Ös vatten med en glasburk, vrid ur moppen eller slunga ut ett klot av vatten genom fönstret med tankekraft. I det här 3D-actionspelet står vattnets fysik i centrum. Ta dig an 21 översvämmade platser i Seoul på egen hand eller online i lag med upp till 8 spelare.",
+    "floodAction": "3D-fysik och action",
+    "floodSingle": "En spelare",
+    "floodCaptions": [
+      "En regnbåge från det översvämmade vardagsrummet",
+      "Ett vattenklot i simhallen",
+      "Spela tillsammans med vänner online",
+      "Töm ett internetkafé med ett svart hål",
+      "Ett översvämmat klassrum",
+      "Nyheterna i souterränglägenheten",
+      "Ös ut vatten ur en koreansk bastu",
+      "Mobilen i spelet"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-swedish.webp",
+      "flood-5-common.webp",
+      "flood-6-swedish.webp",
+      "flood-7-common.webp",
+      "flood-8-swedish.webp"
+    ]
   },
   "no": {
     "name": "Norsk",
@@ -922,9 +1282,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "norwegian",
     "retentionHeading": "Oppbevaring og sletting",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Brukerstøtte",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Personvernerklæring | SoulSeoul · Steam PC",
-    "description": "Oppdag Seoul Zombie City fra indiestudioet SoulSeoul. Se skjermbilder, finn spillet på Steam eller kontakt brukerstøtten vår.",
+    "description": "Et indiestudio som gjør hverdagen i Seoul til et eventyr · Seoul Flood City · Seoul Zombie City · Skjermbilder · Steam · Brukerstøtte",
     "ogLocale": "nb_NO",
     "steamPolicy": "Begge spillene lagrer fremdrift og innstillinger på PC-en uten en egen SoulSeoul-konto. Ved tilkobling til Steam registreres prestasjoner på kontoen. Med Steam Cloud aktivert kan utvalgte lagringsfiler synkroniseres med Valves servere.",
     "localPolicy": "Lokale filer kan bli liggende til du overskriver eller sletter dem. Sletting fjerner ikke automatisk alle opplysninger hos Steam eller Epic. Valve håndterer Steam-kontoer, kjøp, betalinger og skydata. Bruk kontoinnstillingene eller Steam-kundestøtten for å administrere data eller be om sletting.",
@@ -942,7 +1302,31 @@ window.SoulSeoulLanguages = {
     "metrics": "For å levere tjenesten behandler Epic tilfeldige økt-ID-er, antall API-kall, forsinkelse samt HTTP-koder og interne statuskoder via EOS SDK.",
     "retention": "Epic kan logge kilde-IP for EOS-forespørsler og opplyser at disse loggene lagres i 30 dager. Perioden gjelder ikke alle ID-er og oppføringer. Andre perioder avhenger av data, driftsbehov og lovkrav.",
     "request": "Send spilltittel og forespørsel om innsyn, retting, sletting eller begrensning av behandling til adressen nedenfor. Vi kan trenge flere opplysninger for å finne EOS-data. Når identitet og data er kontrollert, forklarer SoulSeoul hva som kan gjøres via Epic og hvordan. Ikke send passord eller bekreftelseskoder.",
-    "international": "Ifølge vilkårene kan Epic og leverandørene behandle data i USA og andre land der de driver virksomhet."
+    "international": "Ifølge vilkårene kan Epic og leverandørene behandle data i USA og andre land der de driver virksomhet.",
+    "floodIntro": "Stua er oversvømt! Øs vann med en glasskrukke, vri opp moppen eller slyng en vannkule ut av vinduet med tankens kraft. I dette 3D-actionspillet står vannets fysikk i sentrum. Få vannet ut av 21 oversvømte steder i Seoul. Spill alene eller på nett i lag med opptil 8 spillere.",
+    "floodAction": "3D-fysikk og action",
+    "floodSingle": "Én spiller",
+    "floodCaptions": [
+      "Regnbuen fra den oversvømte stua",
+      "En vannkule i svømmehallen",
+      "Samarbeid med venner på nett",
+      "Tøm en nettkafé med et svart hull",
+      "Et oversvømt klasserom",
+      "Nyheter i kjellerleiligheten",
+      "Øs ut vann i en koreansk badstue",
+      "Mobilen i spillet"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-norwegian.webp",
+      "flood-5-common.webp",
+      "flood-6-norwegian.webp",
+      "flood-7-common.webp",
+      "flood-8-norwegian.webp"
+    ]
   },
   "fi": {
     "name": "Suomi",
@@ -981,9 +1365,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "finnish",
     "retentionHeading": "Säilytys ja poistaminen",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Tuki",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Tietosuojaseloste | SoulSeoul · Steam PC",
-    "description": "Tutustu SoulSeoul-indiepelistudion peliin Seoul Zombie City. Katso kuvakaappaukset, siirry Steam-kauppaan tai ota yhteyttä tukeen.",
+    "description": "Indiepelistudio, joka tekee Soulin arjesta seikkailun · Seoul Flood City · Seoul Zombie City · Kuvakaappaukset · Steam · Tuki",
     "ogLocale": "fi_FI",
     "steamPolicy": "Molemmat pelit tallentavat edistymisen ja asetukset tietokoneelle ilman erillistä SoulSeoul-tiliä. Steam-yhteyden aikana saavutukset kirjataan Steam-tilille. Jos Steam Cloud on käytössä, valitut tallennustiedostot voidaan synkronoida Valven palvelimille.",
     "localPolicy": "Paikalliset tiedostot voivat säilyä, kunnes korvaat tai poistat ne. Poistaminen ei automaattisesti poista kaikkia Steamin tai Epicin tietoja. Valve käsittelee Steam-tilejä, ostoja, maksuja ja pilvitietoja. Voit hallita tietoja tiliasetuksissa ja pyytää poistamista Steam-tuelta.",
@@ -1001,7 +1385,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Palvelun tarjoamiseksi Epic käsittelee EOS SDK:n kautta satunnaisia istuntotunnuksia, API-kutsujen määriä, viiveitä sekä HTTP- ja sisäisiä tilakoodeja.",
     "retention": "Epic voi kirjata EOS-pyyntöjen lähde-IP-osoitteen ja kertoo säilyttävänsä näitä lokeja 30 päivää. Aika ei koske kaikkia tunnisteita tai tietoja. Muut ajat riippuvat tiedoista, palvelun tarpeista ja laista.",
     "request": "Voit pyytää tietojen tarkastusta, oikaisua, poistamista tai käsittelyn rajoitusta lähettämällä pelin nimen ja pyynnön alla olevaan osoitteeseen. EOS-tietojen löytämiseen voidaan tarvita lisätietoja. Tarkistettuaan pyytäjän ja tiedot SoulSeoul kertoo, mitä Epicin kautta voi tehdä ja miten. Älä lähetä salasanoja tai vahvistuskoodeja.",
-    "international": "Epicin ehtojen mukaan Epic ja sen palveluntarjoajat voivat käsitellä tietoja Yhdysvalloissa ja muissa toimintamaissaan."
+    "international": "Epicin ehtojen mukaan Epic ja sen palveluntarjoajat voivat käsitellä tietoja Yhdysvalloissa ja muissa toimintamaissaan.",
+    "floodIntro": "Olohuone tulvii! Kauho vettä lasipurkilla, väännä moppi kuivaksi tai sinkoa vesipallo ikkunasta ulos ajatuksen voimalla. Tässä veden fysiikkaan perustuvassa 3D-toimintapelissä sinua odottaa 21 kohdetta Soulissa. Pelaa yksin tai verkossa jopa 8 hengen porukalla.",
+    "floodAction": "3D-fysiikkatoiminta",
+    "floodSingle": "Yksinpeli",
+    "floodCaptions": [
+      "Sateenkaari tulvivan olohuoneen ikkunasta",
+      "Vesipallo uimahallissa",
+      "Yhteistyötä verkossa ystävien kanssa",
+      "Nettikahvilan tyhjennys mustalla aukolla",
+      "Tulviva luokkahuone",
+      "Uutiset kellariasunnossa",
+      "Veden kauhomista korealaisessa saunassa",
+      "Pelin älypuhelin"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-finnish.webp",
+      "flood-5-common.webp",
+      "flood-6-finnish.webp",
+      "flood-7-common.webp",
+      "flood-8-finnish.webp"
+    ]
   },
   "pl": {
     "name": "Polski",
@@ -1040,9 +1448,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "polish",
     "retentionHeading": "Przechowywanie i usuwanie",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Pomoc",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Polityka prywatności | SoulSeoul · Steam PC",
-    "description": "Poznaj Seoul Zombie City niezależnego studia SoulSeoul. Zobacz zrzuty ekranu, odwiedź sklep Steam lub skontaktuj się z pomocą techniczną.",
+    "description": "Niezależne studio gier, które zmienia codzienność Seulu w przygodę · Seoul Flood City · Seoul Zombie City · Zrzuty ekranu · Steam · Pomoc",
     "ogLocale": "pl_PL",
     "steamPolicy": "Obie gry zapisują postępy i ustawienia na komputerze bez osobnego konta SoulSeoul. Po połączeniu ze Steam osiągnięcia są zapisywane na koncie Steam. Po włączeniu Steam Cloud wybrane pliki zapisów mogą być synchronizowane z serwerami Valve.",
     "localPolicy": "Pliki lokalne mogą pozostać na komputerze do czasu ich nadpisania lub usunięcia. Ich usunięcie nie kasuje automatycznie wszystkich danych Steam czy Epic. Valve obsługuje konta Steam, zakupy, płatności i zapisy w chmurze. Zarządzaj danymi w ustawieniach konta lub poproś o usunięcie przez Pomoc techniczną Steam.",
@@ -1060,7 +1468,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Aby świadczyć usługę, Epic przetwarza przez SDK EOS losowe identyfikatory sesji, liczbę wywołań API, opóźnienia oraz kody stanu HTTP i kody wewnętrzne.",
     "retention": "Epic może rejestrować źródłowy adres IP żądań EOS i podaje, że zachowuje te dzienniki przez 30 dni. Okres ten nie obejmuje wszystkich identyfikatorów i zapisów. Inne okresy zależą od danych, potrzeb usługi i prawa.",
     "request": "Aby uzyskać dostęp do danych, sprostować je, usunąć lub ograniczyć przetwarzanie, wyślij nazwę gry i wniosek na adres poniżej. Do odnalezienia danych EOS mogą być potrzebne dodatkowe informacje. Po weryfikacji osoby i danych SoulSeoul wyjaśni możliwe działania i procedurę w Epic. Nie wysyłaj haseł ani kodów weryfikacyjnych.",
-    "international": "Warunki Epic dopuszczają przetwarzanie danych przez Epic i dostawców w USA i innych krajach ich działalności."
+    "international": "Warunki Epic dopuszczają przetwarzanie danych przez Epic i dostawców w USA i innych krajach ich działalności.",
+    "floodIntro": "Salon zalany! Nabieraj wodę szklanym słojem, wyciskaj mopa albo wyrzucaj kule wody przez okno siłą umysłu. W tej trójwymiarowej grze akcji opartej na fizyce wody czeka na ciebie 21 miejsc w Seulu. Graj w pojedynkę lub przez sieć w grupie do 8 osób.",
+    "floodAction": "Akcja i fizyka 3D",
+    "floodSingle": "Jeden gracz",
+    "floodCaptions": [
+      "Tęcza za oknem zalanego salonu",
+      "Kula wody na basenie",
+      "Współpraca online ze znajomymi",
+      "Osuszanie kafejki internetowej czarną dziurą",
+      "Zalana sala lekcyjna",
+      "Wiadomości w suterenie",
+      "Wylewanie wody z koreańskiej sauny",
+      "Telefon w grze"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-polish.webp",
+      "flood-5-common.webp",
+      "flood-6-polish.webp",
+      "flood-7-common.webp",
+      "flood-8-polish.webp"
+    ]
   },
   "cs": {
     "name": "Čeština",
@@ -1099,9 +1531,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "czech",
     "retentionHeading": "Uchovávání a odstranění",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Podpora",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Zásady ochrany osobních údajů | SoulSeoul · Steam PC",
-    "description": "Objev hru Seoul Zombie City od nezávislého studia SoulSeoul. Prohlédni si snímky obrazovky, navštiv Steam nebo kontaktuj podporu.",
+    "description": "Nezávislé herní studio, které mění všední život v Soulu v dobrodružství · Seoul Flood City · Seoul Zombie City · Snímky obrazovky · Steam · Podpora",
     "ogLocale": "cs_CZ",
     "steamPolicy": "Obě hry ukládají postup a nastavení do počítače bez samostatného účtu SoulSeoul. Po připojení ke Steamu se na účet zaznamenávají úspěchy. Při zapnuté službě Steam Cloud se mohou vybrané uložené pozice synchronizovat se servery společnosti Valve.",
     "localPolicy": "Místní soubory mohou zůstat v počítači, dokud je nepřepíšeš nebo nesmažeš. Smazání automaticky neodstraní všechny záznamy Steamu nebo Epicu. Valve spravuje účty Steam, nákupy, platby a cloudová data. Pro správu nebo žádosti o výmaz použij nastavení účtu či podporu Steamu.",
@@ -1119,7 +1551,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Epic pro provoz služby zpracovává prostřednictvím SDK EOS náhodné identifikátory relací, počty volání API, latenci a stavové kódy HTTP i interní kódy.",
     "retention": "Epic může zaznamenávat zdrojové IP adresy požadavků EOS a uvádí, že tyto protokoly uchovává 30 dní. Lhůta neplatí pro všechny identifikátory a záznamy. Jiné doby se liší podle údajů, potřeb služby a zákona.",
     "request": "Pro přístup, opravu, výmaz nebo omezení zpracování pošli název hry a žádost na níže uvedenou adresu. K vyhledání záznamů EOS mohou být nutné další informace. Po ověření žadatele a údajů SoulSeoul vysvětlí možnosti a postup u Epicu. Neposílej hesla ani ověřovací kódy.",
-    "international": "Podle podmínek mohou Epic a jeho dodavatelé zpracovávat údaje v USA a dalších zemích, kde působí."
+    "international": "Podle podmínek mohou Epic a jeho dodavatelé zpracovávat údaje v USA a dalších zemích, kde působí.",
+    "floodIntro": "Obývák je pod vodou! Nabírej vodu do sklenice, ždímej mop nebo telekinezí vyhoď celou vodní kouli z okna. V téhle 3D akci založené na fyzice vody tě čeká 21 míst v Soulu. Hraj sólo nebo online v týmu až o 8 hráčích.",
+    "floodAction": "Akce s 3D fyzikou",
+    "floodSingle": "Jeden hráč",
+    "floodCaptions": [
+      "Duha za oknem zatopeného obýváku",
+      "Vodní koule v bazénu",
+      "Online spolupráce s přáteli",
+      "Odčerpání vody z internetové kavárny černou dírou",
+      "Zatopená třída",
+      "Zprávy v suterénním bytě",
+      "Vylévání vody v korejské sauně",
+      "Telefon ve hře"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-czech.webp",
+      "flood-5-common.webp",
+      "flood-6-czech.webp",
+      "flood-7-common.webp",
+      "flood-8-czech.webp"
+    ]
   },
   "ru": {
     "name": "Русский",
@@ -1158,9 +1614,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "russian",
     "retentionHeading": "Хранение и удаление",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Поддержка",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Политика конфиденциальности | SoulSeoul · Steam PC",
-    "description": "Знакомьтесь с Seoul Zombie City от инди-студии SoulSeoul. Посмотрите скриншоты, откройте страницу игры в Steam или обратитесь в поддержку.",
+    "description": "Инди-студия, которая превращает будни Сеула в приключение · Seoul Flood City · Seoul Zombie City · Скриншоты · Steam · Поддержка",
     "ogLocale": "ru_RU",
     "steamPolicy": "Обе игры сохраняют прогресс и настройки на компьютере. Отдельная учётная запись SoulSeoul не нужна. При подключении к Steam достижения записываются в аккаунт. Если включён Steam Cloud, выбранные файлы сохранений могут синхронизироваться с серверами Valve.",
     "localPolicy": "Локальные файлы могут оставаться на компьютере до перезаписи или удаления. Удаление не стирает автоматически все записи Steam или Epic. Valve обрабатывает данные аккаунта Steam, покупок, платежей и облачных сохранений. Для управления данными и запросов на удаление используйте настройки аккаунта или поддержку Steam.",
@@ -1178,7 +1634,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Для работы сервиса Epic через SDK EOS обрабатывает случайные идентификаторы сеансов, число вызовов API, задержку, коды HTTP и внутренние коды состояния.",
     "retention": "Epic может записывать исходный IP-адрес запросов EOS и указывает, что хранит эти журналы 30 дней. Этот срок не распространяется на все идентификаторы и записи. Другие сроки зависят от вида данных, нужд сервиса и требований закона.",
     "request": "Для доступа к данным, исправления, удаления или ограничения обработки пришлите название игры и запрос на адрес ниже. Для поиска записей EOS могут понадобиться дополнительные сведения. После проверки личности и записей SoulSeoul объяснит, какие действия возможны через Epic и в каком порядке. Не присылайте пароли и коды подтверждения.",
-    "international": "По условиям Epic компания и её поставщики могут обрабатывать данные в США и других странах своей деятельности."
+    "international": "По условиям Epic компания и её поставщики могут обрабатывать данные в США и других странах своей деятельности.",
+    "floodIntro": "Гостиная затоплена! Вычерпывайте воду стеклянной банкой, выжимайте швабру или силой мысли швыряйте водяные шары за окно. В этом трёхмерном экшене с физикой воды вам предстоит осушить 21 локацию в Сеуле. Играйте в одиночку или по сети в команде до 8 игроков.",
+    "floodAction": "Экшен с 3D-физикой",
+    "floodSingle": "Один игрок",
+    "floodCaptions": [
+      "Радуга за окном затопленной гостиной",
+      "Водяной шар в бассейне",
+      "Совместная игра с друзьями по сети",
+      "Осушение компьютерного клуба чёрной дырой",
+      "Затопленный класс",
+      "Новости в полуподвальной квартире",
+      "Вычерпывание воды в корейской сауне",
+      "Смартфон в игре"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-russian.webp",
+      "flood-5-common.webp",
+      "flood-6-russian.webp",
+      "flood-7-common.webp",
+      "flood-8-russian.webp"
+    ]
   },
   "uk": {
     "name": "Українська",
@@ -1217,9 +1697,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "ukrainian",
     "retentionHeading": "Зберігання та видалення",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Підтримка",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Політика конфіденційності | SoulSeoul · Steam PC",
-    "description": "Дізнайтеся більше про Seoul Zombie City від інді-студії SoulSeoul. Перегляньте знімки екрана, відкрийте сторінку в Steam або зверніться до підтримки.",
+    "description": "Інді-студія, що перетворює будні Сеула на пригоду · Seoul Flood City · Seoul Zombie City · Знімки екрана · Steam · Підтримка",
     "ogLocale": "uk_UA",
     "steamPolicy": "Обидві гри зберігають прогрес і налаштування на комп’ютері без окремого облікового запису SoulSeoul. Після підключення до Steam досягнення записуються у вашому акаунті. Якщо ввімкнено Steam Cloud, визначені файли збережень можуть синхронізуватися із серверами Valve.",
     "localPolicy": "Локальні файли можуть залишатися на комп’ютері до перезапису або видалення. Видалення не стирає автоматично всіх записів Steam чи Epic. Valve обробляє дані облікового запису Steam, покупок, платежів і хмарних збережень. Для керування даними та запитів на видалення скористайтеся налаштуваннями акаунта чи підтримкою Steam.",
@@ -1237,7 +1717,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Для роботи сервісу Epic через SDK EOS обробляє випадкові ідентифікатори сеансів, кількість викликів API, затримку, коди HTTP та внутрішні коди стану.",
     "retention": "Epic може записувати вихідні IP-адреси запитів EOS і зазначає, що зберігає ці журнали 30 днів. Цей строк не поширюється на всі ідентифікатори й записи. Інші строки залежать від даних, потреб сервісу й законодавства.",
     "request": "Для доступу, виправлення, видалення чи обмеження обробки надішліть назву гри й запит на адресу нижче. Для пошуку записів EOS можуть знадобитися додаткові відомості. Після перевірки особи та записів SoulSeoul пояснить, які дії можливі через Epic і як їх здійснити. Не надсилайте паролів чи кодів підтвердження.",
-    "international": "За умовами Epic компанія та її постачальники можуть обробляти дані у США й інших країнах своєї діяльності."
+    "international": "За умовами Epic компанія та її постачальники можуть обробляти дані у США й інших країнах своєї діяльності.",
+    "floodIntro": "Вітальню затопило! Вичерпуйте воду скляною банкою, викручуйте швабру або силою думки викидайте водяні кулі за вікно. У цьому тривимірному екшені з фізикою води на вас чекає 21 локація в Сеулі. Грайте наодинці або онлайн у команді до 8 осіб.",
+    "floodAction": "Екшн із 3D-фізикою",
+    "floodSingle": "Один гравець",
+    "floodCaptions": [
+      "Веселка за вікном затопленої вітальні",
+      "Водяна куля в басейні",
+      "Спільна гра з друзями онлайн",
+      "Осушення комп’ютерного клубу чорною дірою",
+      "Затоплений клас",
+      "Новини в напівпідвальній квартирі",
+      "Вичерпування води в корейській сауні",
+      "Смартфон у грі"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-ukrainian.webp",
+      "flood-5-common.webp",
+      "flood-6-ukrainian.webp",
+      "flood-7-common.webp",
+      "flood-8-ukrainian.webp"
+    ]
   },
   "bg": {
     "name": "Български",
@@ -1276,9 +1780,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "bulgarian",
     "retentionHeading": "Съхранение и изтриване",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Поддръжка",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Политика за поверителност | SoulSeoul · Steam PC",
-    "description": "Открий Seoul Zombie City на независимото студио SoulSeoul. Разгледай екранните снимки, посети Steam или се свържи с екипа за поддръжка.",
+    "description": "Независимо студио, което превръща ежедневието на Сеул в приключение · Seoul Flood City · Seoul Zombie City · Екранни снимки · Steam · Поддръжка",
     "ogLocale": "bg_BG",
     "steamPolicy": "И двете игри записват напредъка и настройките на компютъра без отделен профил в SoulSeoul. При връзка със Steam постиженията се записват в профила ти. Ако Steam Cloud е активиран, определени файлове със записани игри може да се синхронизират със сървърите на Valve.",
     "localPolicy": "Локалните файлове може да останат, докато ги презапишеш или изтриеш. Изтриването им не премахва автоматично всички записи на Steam или Epic. Valve обработва профилите в Steam, покупките, плащанията и облачните записи. За управление и заявки за изтриване използвай настройките на профила или поддръжката на Steam.",
@@ -1296,7 +1800,31 @@ window.SoulSeoulLanguages = {
     "metrics": "За предоставяне на услугата Epic обработва чрез EOS SDK случайни идентификатори на сесии, брой извиквания на API, закъснение, HTTP и вътрешни кодове за състояние.",
     "retention": "Epic може да записва изходния IP адрес на заявки към EOS и посочва, че пази тези дневници 30 дни. Срокът не важи за всички идентификатори и записи. Другите срокове зависят от вида данни, нуждите на услугата и закона.",
     "request": "За достъп, корекция, изтриване или ограничаване на обработването изпрати заглавието и искането си на адреса по-долу. Може да са нужни още данни за намиране на записите в EOS. След проверка на заявителя и записите SoulSeoul ще обясни възможните действия чрез Epic. Не изпращай пароли или кодове за потвърждение.",
-    "international": "Условията на Epic позволяват на компанията и доставчиците ѝ да обработват данни в САЩ и други държави, в които работят."
+    "international": "Условията на Epic позволяват на компанията и доставчиците ѝ да обработват данни в САЩ и други държави, в които работят.",
+    "floodIntro": "Холът е наводнен! Изгребвай вода със стъклен буркан, изстисквай мопа или изхвърляй водни кълба през прозореца с телекинеза. Тази 3D екшън игра използва физиката на водата и те отвежда на 21 места в Сеул. Играй самостоятелно или онлайн в отбор до 8 души.",
+    "floodAction": "Екшън с 3D физика",
+    "floodSingle": "Един играч",
+    "floodCaptions": [
+      "Дъга през прозореца на наводнения хол",
+      "Водна сфера в басейна",
+      "Онлайн игра с приятели",
+      "Отводняване на интернет клуб с черна дупка",
+      "Наводнена класна стая",
+      "Новините в полусутерена",
+      "Изгребване на вода в корейска сауна",
+      "Телефонът в играта"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-bulgarian.webp",
+      "flood-5-common.webp",
+      "flood-6-bulgarian.webp",
+      "flood-7-common.webp",
+      "flood-8-bulgarian.webp"
+    ]
   },
   "hu": {
     "name": "Magyar",
@@ -1335,9 +1863,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "hungarian",
     "retentionHeading": "Megőrzés és törlés",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Ügyfélszolgálat",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Adatkezelési tájékoztató | SoulSeoul · Steam PC",
-    "description": "Ismerd meg a SoulSeoul független stúdió Seoul Zombie City című játékát. Nézd meg a képernyőképeket, keresd fel a Steam áruházat vagy írj az ügyfélszolgálatnak.",
+    "description": "Független játékstúdió, ahol Szöul hétköznapjai kalanddá válnak · Seoul Flood City · Seoul Zombie City · Képernyőképek · Steam · Ügyfélszolgálat",
     "ogLocale": "hu_HU",
     "steamPolicy": "Mindkét játék a számítógépen tárolja a haladást és a beállításokat. Külön SoulSeoul-fiók nem szükséges. Ha csatlakozol a Steamhez, az elért teljesítmények a fiókodhoz kerülnek. Bekapcsolt Steam Cloud esetén a kijelölt mentések szinkronizálhatók a Valve szervereivel.",
     "localPolicy": "A helyi fájlok felülírásig vagy törlésig megmaradhatnak. Törlésük nem távolít el automatikusan minden adatot a Steam vagy az Epic rendszeréből. A Steam-fiókokat, a vásárlásokat, a fizetéseket és a felhőadatokat a Valve kezeli. A beállításokhoz és a törlési kérelmekhez használd a fiókbeállításokat vagy a Steam ügyfélszolgálatát.",
@@ -1355,7 +1883,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Az Epic a szolgáltatáshoz az EOS SDK segítségével véletlenszerű munkamenet-azonosítókat, API-hívásszámokat, késleltetést, HTTP- és belső állapotkódokat kezel.",
     "retention": "Az Epic naplózhatja az EOS-kérések forrás-IP-címét, és közlése szerint ezeket a naplókat 30 napig tárolja. Ez nem minden azonosítóra és adatra érvényes. A további időtartamok az adatoktól, a szolgáltatás igényeitől és a jogszabályoktól függnek.",
     "request": "Hozzáférés, helyesbítés, törlés vagy az adatkezelés korlátozása érdekében küldd el a játék címét és a kérésedet az alábbi címre. Az EOS-adatok azonosításához további információ kellhet. A kérelmező és az adatok ellenőrzése után a SoulSeoul ismerteti az Epicnél elérhető lehetőségeket és lépéseket. Jelszót vagy ellenőrző kódot ne küldj.",
-    "international": "Az Epic feltételei szerint az Epic és szolgáltatói az Egyesült Államokban és más működési országokban is kezelhetnek adatokat."
+    "international": "Az Epic feltételei szerint az Epic és szolgáltatói az Egyesült Államokban és más működési országokban is kezelhetnek adatokat.",
+    "floodIntro": "Vízben áll a nappali! Meríts vizet egy befőttesüveggel, csavard ki a felmosót, vagy hajíts ki egy egész vízgömböt az ablakon telekinézissel. Ebben a víz fizikájára épülő 3D-s akciójátékban 21 szöuli helyszín vár rád. Játssz egyedül vagy online, akár 8 fős csapatban.",
+    "floodAction": "3D-s fizikai akció",
+    "floodSingle": "Egyjátékos",
+    "floodCaptions": [
+      "Szivárvány az elárasztott nappali ablakából",
+      "Vízgömb az uszodában",
+      "Online játék barátokkal",
+      "Az internetkávézó víztelenítése fekete lyukkal",
+      "Elárasztott tanterem",
+      "Híradó a szuterénlakásban",
+      "Vízmerés a koreai szaunában",
+      "A játékbeli telefon"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-hungarian.webp",
+      "flood-5-common.webp",
+      "flood-6-hungarian.webp",
+      "flood-7-common.webp",
+      "flood-8-hungarian.webp"
+    ]
   },
   "ro": {
     "name": "Română",
@@ -1394,9 +1946,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "romanian",
     "retentionHeading": "Păstrare și ștergere",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Asistență",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Politica de confidențialitate | SoulSeoul · Steam PC",
-    "description": "Descoperă Seoul Zombie City de la studioul independent SoulSeoul. Vezi capturile de ecran, vizitează magazinul Steam sau contactează echipa de asistență.",
+    "description": "Un studio indie care transformă viața de zi cu zi din Seul în aventură · Seoul Flood City · Seoul Zombie City · Capturi de ecran · Steam · Asistență",
     "ogLocale": "ro_RO",
     "steamPolicy": "Ambele jocuri salvează progresul și setările pe PC fără un cont separat SoulSeoul. Când te conectezi la Steam, realizările se înregistrează în cont. Dacă activezi Steam Cloud, fișierele de salvare desemnate pot fi sincronizate cu serverele Valve.",
     "localPolicy": "Fișierele locale pot rămâne până le suprascrii sau le ștergi. Ștergerea lor nu elimină automat toate înregistrările Steam sau Epic. Valve gestionează conturile Steam, achizițiile, plățile și datele din cloud. Pentru setări și cereri de ștergere folosește contul sau asistența Steam.",
@@ -1414,7 +1966,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Pentru furnizarea serviciului, Epic prelucrează prin SDK-ul EOS identificatori aleatorii de sesiune, numărul de apeluri API, latența, codurile HTTP și codurile interne de stare.",
     "retention": "Epic poate înregistra IP-ul sursă al cererilor EOS și precizează că păstrează aceste jurnale 30 de zile. Termenul nu este general pentru toți identificatorii și toate înregistrările. Alte durate depind de date, nevoile serviciului și lege.",
     "request": "Pentru acces, rectificare, ștergere sau restricționarea prelucrării, trimite titlul jocului și solicitarea la adresa de mai jos. Pot fi necesare detalii pentru a găsi înregistrările EOS. După verificarea solicitantului și a datelor, SoulSeoul va explica opțiunile și procedura prin Epic. Nu trimite parole sau coduri de verificare.",
-    "international": "Condițiile Epic permit companiei și furnizorilor să prelucreze date în SUA și alte țări în care operează."
+    "international": "Condițiile Epic permit companiei și furnizorilor să prelucreze date în SUA și alte țări în care operează.",
+    "floodIntro": "Sufrageria e inundată! Scoate apa cu un borcan de sticlă, stoarce mopul sau aruncă pe geam o sferă de apă prin telekinezie. În acest joc de acțiune 3D, folosește fizica apei în avantajul tău în 21 de locuri din Seul. Joacă solo sau online în echipe de până la 8 persoane.",
+    "floodAction": "Acțiune și fizică 3D",
+    "floodSingle": "Un jucător",
+    "floodCaptions": [
+      "Un curcubeu văzut din sufrageria inundată",
+      "O sferă de apă la piscină",
+      "Cooperare online cu prietenii",
+      "Drenarea unui internet café cu o gaură neagră",
+      "Sala de clasă inundată",
+      "Știrile în apartamentul de la demisol",
+      "Scoaterea apei dintr-o saună coreeană",
+      "Telefonul din joc"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-romanian.webp",
+      "flood-5-common.webp",
+      "flood-6-romanian.webp",
+      "flood-7-common.webp",
+      "flood-8-romanian.webp"
+    ]
   },
   "el": {
     "name": "Ελληνικά",
@@ -1453,9 +2029,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "greek",
     "retentionHeading": "Διατήρηση και διαγραφή",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Υποστήριξη",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Πολιτική απορρήτου | SoulSeoul · Steam PC",
-    "description": "Γνώρισε το Seoul Zombie City από το ανεξάρτητο στούντιο SoulSeoul. Δες στιγμιότυπα, βρες το παιχνίδι στο Steam ή επικοινώνησε με την υποστήριξη.",
+    "description": "Ένα ανεξάρτητο στούντιο που κάνει την καθημερινότητα της Σεούλ περιπέτεια · Seoul Flood City · Seoul Zombie City · Στιγμιότυπα · Steam · Υποστήριξη",
     "ogLocale": "el_GR",
     "steamPolicy": "Και τα δύο παιχνίδια αποθηκεύουν την πρόοδο και τις ρυθμίσεις στον υπολογιστή χωρίς χωριστό λογαριασμό SoulSeoul. Όταν συνδέεσαι στο Steam, τα επιτεύγματα καταγράφονται στον λογαριασμό σου. Αν είναι ενεργό το Steam Cloud, επιλεγμένα αρχεία αποθήκευσης μπορεί να συγχρονίζονται με τους διακομιστές της Valve.",
     "localPolicy": "Τα τοπικά αρχεία μπορεί να παραμείνουν μέχρι να τα αντικαταστήσεις ή να τα διαγράψεις. Η διαγραφή τους δεν καταργεί αυτόματα όλες τις εγγραφές του Steam ή της Epic. Η Valve διαχειρίζεται λογαριασμούς Steam, αγορές, πληρωμές και δεδομένα στο cloud. Για διαχείριση ή αιτήματα διαγραφής χρησιμοποίησε τις ρυθμίσεις λογαριασμού ή την υποστήριξη Steam.",
@@ -1473,7 +2049,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Για την παροχή της υπηρεσίας η Epic επεξεργάζεται μέσω του EOS SDK τυχαία αναγνωριστικά συνεδρίας, πλήθος κλήσεων API, καθυστέρηση και κωδικούς κατάστασης HTTP και εσωτερικούς κωδικούς.",
     "retention": "Η Epic μπορεί να καταγράφει την IP προέλευσης των αιτημάτων EOS και αναφέρει ότι διατηρεί αυτά τα αρχεία καταγραφής για 30 ημέρες. Η περίοδος δεν ισχύει για όλα τα αναγνωριστικά και τις εγγραφές. Οι λοιπές περίοδοι εξαρτώνται από τα δεδομένα, τις ανάγκες της υπηρεσίας και τον νόμο.",
     "request": "Για πρόσβαση, διόρθωση, διαγραφή ή περιορισμό επεξεργασίας, στείλε τον τίτλο και το αίτημα στην παρακάτω διεύθυνση. Ίσως χρειαστούν επιπλέον στοιχεία για εντοπισμό των εγγραφών EOS. Μετά τον έλεγχο της ταυτότητας και των εγγραφών, η SoulSeoul θα εξηγήσει τις δυνατότητες και τη διαδικασία μέσω Epic. Μη στείλεις συνθηματικά ή κωδικούς επαλήθευσης.",
-    "international": "Οι όροι της Epic επιτρέπουν στην ίδια και στους παρόχους της επεξεργασία στις ΗΠΑ και σε άλλες χώρες δραστηριότητάς τους."
+    "international": "Οι όροι της Epic επιτρέπουν στην ίδια και στους παρόχους της επεξεργασία στις ΗΠΑ και σε άλλες χώρες δραστηριότητάς τους.",
+    "floodIntro": "Το σαλόνι πλημμύρισε! Βγάλε το νερό με ένα γυάλινο βάζο, στύψε τη σφουγγαρίστρα ή πέτα μια σφαίρα νερού έξω από το παράθυρο με τη δύναμη της σκέψης. Ένα 3D παιχνίδι δράσης με επίκεντρο τη φυσική του νερού σε 21 μέρη στη Σεούλ. Παίξε σόλο ή online σε ομάδα έως 8 ατόμων.",
+    "floodAction": "Δράση και φυσική 3D",
+    "floodSingle": "Ένας παίκτης",
+    "floodCaptions": [
+      "Ουράνιο τόξο από το πλημμυρισμένο σαλόνι",
+      "Μια σφαίρα νερού στην πισίνα",
+      "Συνεργασία με φίλους στο διαδίκτυο",
+      "Άντληση νερού σε ίντερνετ καφέ με μαύρη τρύπα",
+      "Η πλημμυρισμένη τάξη",
+      "Οι ειδήσεις στο ημιυπόγειο",
+      "Άδειασμα νερού στην κορεατική σάουνα",
+      "Το κινητό του παιχνιδιού"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-greek.webp",
+      "flood-5-common.webp",
+      "flood-6-greek.webp",
+      "flood-7-common.webp",
+      "flood-8-greek.webp"
+    ]
   },
   "tr": {
     "name": "Türkçe",
@@ -1512,9 +2112,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "turkish",
     "retentionHeading": "Saklama ve silme",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Destek",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Gizlilik politikası | SoulSeoul · Steam PC",
-    "description": "Bağımsız oyun stüdyosu SoulSeoul’un Seoul Zombie City oyununu keşfet. Ekran görüntülerine göz at, Steam mağazasını ziyaret et veya destek ekibimize ulaş.",
+    "description": "Seul’deki günlük yaşamı maceraya dönüştüren bağımsız oyun stüdyosu · Seoul Flood City · Seoul Zombie City · Ekran görüntüleri · Steam · Destek",
     "ogLocale": "tr_TR",
     "steamPolicy": "İki oyun da ayrı bir SoulSeoul hesabı gerektirmeden ilerlemeyi ve ayarları bilgisayara kaydeder. Steam bağlantısı varken başarımlar hesabına işlenir. Steam Cloud açıksa belirlenen kayıt dosyaları Valve sunucularıyla eşitlenebilir.",
     "localPolicy": "Yerel dosyalar üzerine yazılana veya silinene kadar kalabilir. Dosyaları silmek Steam ya da Epic’teki tüm kayıtları otomatik olarak silmez. Steam hesaplarını, satın alımları, ödemeleri ve bulut verilerini Valve işler. Yönetim ve silme talepleri için hesap ayarlarını veya Steam Destek’i kullanabilirsin.",
@@ -1532,7 +2132,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Epic hizmet sunmak için EOS SDK üzerinden rastgele oturum kimliklerini, API çağrı sayısını, gecikmeyi, HTTP ve dahili durum kodlarını işler.",
     "retention": "Epic, EOS isteklerinin kaynak IP adresini kaydedebilir ve bu günlükleri 30 gün tuttuğunu belirtir. Bu süre tüm kimlikler ve kayıtlar için geçerli değildir. Diğer süreler veriye, hizmet ihtiyaçlarına ve yasaya göre değişebilir.",
     "request": "Erişim, düzeltme, silme veya işlemeyi kısıtlama için oyun adını ve talebini aşağıdaki adrese ilet. EOS kayıtlarını bulmak için ek bilgi gerekebilir. SoulSeoul kimliği ve kayıtları doğruladıktan sonra Epic üzerinden yapılabilecek işlemleri ve süreci açıklar. Parola veya doğrulama kodu gönderme.",
-    "international": "Epic koşulları uyarınca Epic ve sağlayıcıları ABD ve faaliyet gösterdikleri diğer ülkelerde veri işleyebilir."
+    "international": "Epic koşulları uyarınca Epic ve sağlayıcıları ABD ve faaliyet gösterdikleri diğer ülkelerde veri işleyebilir.",
+    "floodIntro": "Salonu su bastı! Cam kavanozla suyu boşalt, paspası sık ya da telekineziyle koca bir su küresini pencereden fırlat. Su fiziğine dayalı bu 3D aksiyon oyununda Seul’de su basan 21 mekândaki suyu tahliye et. Tek başına oyna ya da çevrimiçi olarak en fazla 8 kişilik bir ekibe katıl.",
+    "floodAction": "3D fizik ve aksiyon",
+    "floodSingle": "Tek oyunculu",
+    "floodCaptions": [
+      "Su basan salondan görünen gökkuşağı",
+      "Havuzda su küresi",
+      "Arkadaşlarla çevrimiçi iş birliği",
+      "Kara delikle internet kafedeki suyu boşaltma",
+      "Su basan sınıf",
+      "Bodrum kattaki haber yayını",
+      "Kore saunasında su boşaltma",
+      "Oyun içindeki telefon"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-turkish.webp",
+      "flood-5-common.webp",
+      "flood-6-turkish.webp",
+      "flood-7-common.webp",
+      "flood-8-turkish.webp"
+    ]
   },
   "ar": {
     "name": "العربية",
@@ -1571,9 +2195,9 @@ window.SoulSeoulLanguages = {
     "cover": "ar",
     "steamCode": "arabic",
     "retentionHeading": "الاحتفاظ بالبيانات وحذفها",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · الدعم",
+    "pageTitle": "SoulSeoul | مدينة فيضان سيول · Seoul Zombie City",
     "policyTitle": "سياسة الخصوصية | SoulSeoul · Steam PC",
-    "description": "اكتشف لعبة Seoul Zombie City من استوديو SoulSeoul المستقل. شاهد لقطات الشاشة أو انتقل إلى متجر Steam أو تواصل مع فريق الدعم.",
+    "description": "استوديو ألعاب مستقل يحوّل الحياة اليومية في سيول إلى مغامرة · مدينة فيضان سيول · Seoul Zombie City · لقطات الشاشة · Steam · الدعم",
     "ogLocale": "ar_SA",
     "steamPolicy": "تحفظ اللعبتان التقدم والإعدادات على الكمبيوتر دون الحاجة إلى حساب منفصل لدى SoulSeoul. تُسجّل الإنجازات في حساب Steam عند الاتصال به. عند تفعيل Steam Cloud قد تتم مزامنة ملفات الحفظ المحددة مع خوادم Valve.",
     "localPolicy": "قد تبقى الملفات المحلية حتى تستبدلها أو تحذفها. لا يؤدي حذفها تلقائيًا إلى محو جميع سجلات Steam أو Epic. تدير Valve حسابات Steam وعمليات الشراء والدفع والبيانات السحابية. استخدم إعدادات حسابك أو دعم Steam لإدارة البيانات وطلب حذفها.",
@@ -1591,7 +2215,31 @@ window.SoulSeoulLanguages = {
     "metrics": "لتقديم الخدمة، تعالج Epic عبر EOS SDK معرّفات جلسات عشوائية وعدد استدعاءات API وزمن الاستجابة ورموز حالة HTTP والحالة الداخلية.",
     "retention": "قد تسجّل Epic عنوان IP المصدر لطلبات EOS وتذكر أنها تحتفظ بهذه السجلات لمدة 30 يومًا. لا تسري المدة على كل المعرّفات والسجلات. قد تختلف المدد الأخرى بحسب البيانات وحاجة الخدمة والمتطلبات القانونية.",
     "request": "لطلب الوصول أو التصحيح أو الحذف أو تقييد المعالجة، أرسل اسم اللعبة وطلبك إلى البريد أدناه. قد نحتاج إلى تفاصيل إضافية لتحديد سجلات EOS. بعد التحقق من مقدّم الطلب والسجلات، توضح SoulSeoul الإجراءات الممكنة عبر Epic وخطواتها. لا ترسل كلمات المرور أو رموز التحقق.",
-    "international": "وفقًا لشروط Epic، قد تعالج الشركة ومقدّمو خدماتها البيانات في الولايات المتحدة ودول أخرى يعملون فيها."
+    "international": "وفقًا لشروط Epic، قد تعالج الشركة ومقدّمو خدماتها البيانات في الولايات المتحدة ودول أخرى يعملون فيها.",
+    "floodIntro": "غمرت المياه غرفة الجلوس! اغرف الماء بجرّة زجاجية، أو اعصر الممسحة، أو اقذف كرة ماء من النافذة بقوة ذهنك. استكشف ٢١ موقعًا في سيول في لعبة حركة ثلاثية الأبعاد تعتمد على فيزياء الماء. العب بمفردك أو عبر الإنترنت ضمن فريق يضمّ حتى ٨ لاعبين.",
+    "floodAction": "أكشن وفيزياء ثلاثية الأبعاد",
+    "floodSingle": "لاعب واحد",
+    "floodCaptions": [
+      "قوس قزح من غرفة المعيشة المغمورة",
+      "كرة ماء في المسبح",
+      "لعب تعاوني مع الأصدقاء عبر الإنترنت",
+      "تصريف مياه مقهى الإنترنت بثقب أسود",
+      "فصل دراسي مغمور",
+      "نشرة الأخبار في الشقة شبه الأرضية",
+      "نزح المياه من ساونا كورية",
+      "الهاتف داخل اللعبة"
+    ],
+    "floodCover": "flood-cover-arabic.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-arabic.webp",
+      "flood-5-common.webp",
+      "flood-6-arabic.webp",
+      "flood-7-common.webp",
+      "flood-8-arabic.webp"
+    ]
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -1630,9 +2278,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "indonesian",
     "retentionHeading": "Penyimpanan dan penghapusan",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Dukungan",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Kebijakan privasi | SoulSeoul · Steam PC",
-    "description": "Kenali Seoul Zombie City dari studio gim indie SoulSeoul. Lihat tangkapan layar, kunjungi toko Steam, atau hubungi tim dukungan kami.",
+    "description": "Studio gim indie yang mengubah keseharian di Seoul menjadi petualangan · Seoul Flood City · Seoul Zombie City · Tangkapan layar · Steam · Dukungan",
     "ogLocale": "id_ID",
     "steamPolicy": "Kedua gim menyimpan progres dan pengaturan di PC tanpa akun SoulSeoul terpisah. Saat terhubung ke Steam, pencapaian dicatat di akun Steam kamu. Jika Steam Cloud aktif, berkas simpanan tertentu dapat disinkronkan dengan server Valve.",
     "localPolicy": "Berkas lokal dapat tersimpan sampai kamu menimpa atau menghapusnya. Menghapusnya tidak otomatis menghilangkan semua catatan Steam atau Epic. Valve menangani akun Steam, pembelian, pembayaran dan data cloud. Gunakan pengaturan akun atau Dukungan Steam untuk mengelola data dan meminta penghapusan.",
@@ -1650,7 +2298,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Untuk menyediakan layanan, Epic memproses ID sesi acak, jumlah panggilan API, latensi, kode status HTTP dan internal melalui EOS SDK.",
     "retention": "Epic dapat mencatat IP sumber permintaan EOS dan menyatakan log ini disimpan selama 30 hari. Periode ini tidak berlaku untuk semua pengenal atau catatan. Periode lain bergantung pada jenis data, kebutuhan layanan, dan hukum.",
     "request": "Untuk meminta akses, koreksi, penghapusan atau pembatasan pemrosesan, kirim judul gim dan permintaanmu ke email di bawah. Kami mungkin perlu informasi tambahan untuk mencari catatan EOS. Setelah memverifikasi pemohon dan catatan, SoulSeoul akan menjelaskan pilihan dan prosedur melalui Epic. Jangan kirim kata sandi atau kode verifikasi.",
-    "international": "Menurut ketentuannya, Epic dan penyedia layanannya dapat memproses data di AS serta negara lain tempat mereka beroperasi."
+    "international": "Menurut ketentuannya, Epic dan penyedia layanannya dapat memproses data di AS serta negara lain tempat mereka beroperasi.",
+    "floodIntro": "Ruang tamu kebanjiran! Ciduk air dengan stoples kaca, peras kain pel, atau lempar bola air lewat jendela dengan telekinesis. Kuras air di 21 lokasi di Seoul dalam gim aksi 3D yang mengandalkan fisika air. Main sendiri atau online dalam tim beranggotakan hingga 8 orang.",
+    "floodAction": "Aksi dan fisika 3D",
+    "floodSingle": "Pemain tunggal",
+    "floodCaptions": [
+      "Pelangi dari ruang tamu yang kebanjiran",
+      "Bola air di kolam renang",
+      "Kerja sama daring bersama teman",
+      "Menguras warnet dengan lubang hitam",
+      "Ruang kelas yang kebanjiran",
+      "Berita di apartemen semi-basemen",
+      "Menimba air di sauna Korea",
+      "Ponsel di dalam gim"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-indonesian.webp",
+      "flood-5-common.webp",
+      "flood-6-indonesian.webp",
+      "flood-7-common.webp",
+      "flood-8-indonesian.webp"
+    ]
   },
   "ms": {
     "name": "Bahasa Melayu",
@@ -1689,9 +2361,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "malay",
     "retentionHeading": "Penyimpanan dan pemadaman",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Sokongan",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Dasar privasi | SoulSeoul · Steam PC",
-    "description": "Terokai Seoul Zombie City daripada studio permainan indie SoulSeoul. Lihat tangkapan skrin, kunjungi kedai Steam atau hubungi pasukan sokongan kami.",
+    "description": "Studio permainan indie yang mengubah kehidupan harian di Seoul menjadi pengembaraan · Seoul Flood City · Seoul Zombie City · Tangkapan skrin · Steam · Sokongan",
     "ogLocale": "ms_MY",
     "steamPolicy": "Kedua-dua permainan menyimpan kemajuan dan tetapan pada PC tanpa akaun SoulSeoul yang berasingan. Apabila disambungkan ke Steam, pencapaian direkodkan dalam akaun Steam anda. Jika Steam Cloud diaktifkan, fail simpanan tertentu boleh disegerakkan dengan pelayan Valve.",
     "localPolicy": "Fail setempat boleh kekal sehingga anda menulis ganti atau memadamkannya. Pemadaman fail tidak memadamkan semua rekod Steam atau Epic secara automatik. Valve menguruskan akaun Steam, pembelian, pembayaran dan data awan. Gunakan tetapan akaun atau Sokongan Steam untuk pengurusan dan permintaan pemadaman.",
@@ -1709,7 +2381,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Bagi menyediakan perkhidmatan, Epic memproses ID sesi rawak, bilangan panggilan API, kependaman, kod status HTTP dan kod dalaman melalui EOS SDK.",
     "retention": "Epic mungkin merekodkan IP sumber permintaan EOS dan menyatakan bahawa log ini disimpan selama 30 hari. Tempoh ini tidak meliputi semua pengecam dan rekod. Tempoh lain bergantung pada data, keperluan perkhidmatan dan undang-undang.",
     "request": "Untuk meminta akses, pembetulan, pemadaman atau sekatan pemprosesan, hantarkan tajuk permainan dan permintaan ke alamat di bawah. Maklumat tambahan mungkin diperlukan untuk mencari rekod EOS. Selepas mengesahkan pemohon dan rekod, SoulSeoul akan menerangkan tindakan yang boleh diambil melalui Epic serta caranya. Jangan hantar kata laluan atau kod pengesahan.",
-    "international": "Menurut terma Epic, Epic dan penyedianya boleh memproses data di AS dan negara operasi lain."
+    "international": "Menurut terma Epic, Epic dan penyedianya boleh memproses data di AS dan negara operasi lain.",
+    "floodIntro": "Ruang tamu dah banjir! Cedok air dengan balang kaca, perah mop atau lontar bebola air ke luar tingkap dengan telekinesis. Terokai 21 lokasi di Seoul dalam permainan aksi 3D berasaskan fizik air ini. Main sendiri atau bentuk pasukan sehingga 8 orang untuk bermain dalam talian.",
+    "floodAction": "Aksi dan fizik 3D",
+    "floodSingle": "Pemain tunggal",
+    "floodCaptions": [
+      "Pelangi dari ruang tamu yang dinaiki air",
+      "Bebola air di kolam renang",
+      "Kerjasama dalam talian bersama rakan",
+      "Mengeringkan kafe siber dengan lohong hitam",
+      "Bilik darjah yang ditenggelami air",
+      "Berita di apartmen separa bawah tanah",
+      "Mencedok air di sauna Korea",
+      "Telefon dalam permainan"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-malay.webp",
+      "flood-5-common.webp",
+      "flood-6-malay.webp",
+      "flood-7-common.webp",
+      "flood-8-malay.webp"
+    ]
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -1748,9 +2444,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "vietnamese",
     "retentionHeading": "Lưu giữ và xóa dữ liệu",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · Hỗ trợ",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "Chính sách quyền riêng tư | SoulSeoul · Steam PC",
-    "description": "Khám phá Seoul Zombie City của studio game độc lập SoulSeoul. Xem ảnh chụp màn hình, đến cửa hàng Steam hoặc liên hệ với đội ngũ hỗ trợ.",
+    "description": "Studio game độc lập biến cuộc sống thường ngày ở Seoul thành cuộc phiêu lưu · Seoul Flood City · Seoul Zombie City · Ảnh chụp màn hình · Steam · Hỗ trợ",
     "ogLocale": "vi_VN",
     "steamPolicy": "Cả hai trò chơi lưu tiến trình và cài đặt trên PC mà không yêu cầu tài khoản SoulSeoul riêng. Khi kết nối với Steam, thành tích được ghi vào tài khoản Steam. Nếu bật Steam Cloud, các tệp lưu được chỉ định có thể đồng bộ với máy chủ của Valve.",
     "localPolicy": "Tệp cục bộ có thể được giữ cho đến khi bạn ghi đè hoặc xóa. Thao tác xóa không tự động xóa hết dữ liệu trên Steam hay Epic. Valve xử lý tài khoản Steam, đơn hàng, thanh toán và dữ liệu đám mây. Bạn có thể dùng cài đặt tài khoản hoặc bộ phận hỗ trợ Steam để quản lý và yêu cầu xóa.",
@@ -1768,7 +2464,31 @@ window.SoulSeoulLanguages = {
     "metrics": "Để cung cấp dịch vụ, Epic xử lý mã phiên ngẫu nhiên, số lượt gọi API, độ trễ, mã trạng thái HTTP và mã nội bộ qua EOS SDK.",
     "retention": "Epic có thể ghi IP nguồn của yêu cầu EOS và cho biết nhật ký này được lưu trong 30 ngày. Thời hạn này không áp dụng chung cho mọi mã nhận dạng hay hồ sơ. Các thời hạn khác tùy thuộc dữ liệu, nhu cầu vận hành và quy định pháp luật.",
     "request": "Để yêu cầu truy cập, sửa, xóa hoặc hạn chế xử lý, hãy gửi tên game và yêu cầu đến email bên dưới. Chúng tôi có thể cần thêm thông tin để tìm hồ sơ EOS. Sau khi xác minh người yêu cầu và hồ sơ, SoulSeoul sẽ giải thích phạm vi và thủ tục có thể thực hiện qua Epic. Không gửi mật khẩu hoặc mã xác minh.",
-    "international": "Theo điều khoản của Epic, Epic và các nhà cung cấp có thể xử lý dữ liệu tại Mỹ và các quốc gia khác nơi họ hoạt động."
+    "international": "Theo điều khoản của Epic, Epic và các nhà cung cấp có thể xử lý dữ liệu tại Mỹ và các quốc gia khác nơi họ hoạt động.",
+    "floodIntro": "Phòng khách ngập nước rồi! Dùng bình thủy tinh múc nước, vắt cây lau nhà hoặc dùng niệm lực ném cả khối nước ra ngoài cửa sổ. Khám phá 21 địa điểm ở Seoul trong game hành động 3D dựa trên cơ chế vật lý của nước. Chơi một mình hoặc chơi trực tuyến theo nhóm tối đa 8 người.",
+    "floodAction": "Hành động vật lý 3D",
+    "floodSingle": "Chơi đơn",
+    "floodCaptions": [
+      "Cầu vồng nhìn từ phòng khách ngập nước",
+      "Quả cầu nước ở bể bơi",
+      "Chơi phối hợp trực tuyến cùng bạn bè",
+      "Hút nước ở tiệm net bằng hố đen",
+      "Lớp học ngập nước",
+      "Bản tin trong căn hộ bán hầm",
+      "Tát nước ở phòng xông hơi Hàn Quốc",
+      "Điện thoại trong game"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-vietnamese.webp",
+      "flood-5-common.webp",
+      "flood-6-vietnamese.webp",
+      "flood-7-common.webp",
+      "flood-8-vietnamese.webp"
+    ]
   },
   "th": {
     "name": "ไทย",
@@ -1807,9 +2527,9 @@ window.SoulSeoulLanguages = {
     "cover": "en",
     "steamCode": "thai",
     "retentionHeading": "ระยะเวลาจัดเก็บและการลบ",
-    "pageTitle": "SoulSeoul | Seoul Zombie City · ฝ่ายสนับสนุน",
+    "pageTitle": "SoulSeoul | Seoul Flood City · Seoul Zombie City",
     "policyTitle": "นโยบายความเป็นส่วนตัว | SoulSeoul · Steam PC",
-    "description": "รู้จัก Seoul Zombie City จากสตูดิโอเกมอินดี้ SoulSeoul ดูภาพหน้าจอเกม ไปที่ร้านค้า Steam หรือติดต่อทีมสนับสนุนของเรา",
+    "description": "สตูดิโอเกมอินดี้ที่เปลี่ยนชีวิตประจำวันในโซลให้เป็นการผจญภัย · Seoul Flood City · Seoul Zombie City · ภาพหน้าจอ · Steam · ฝ่ายสนับสนุน",
     "ogLocale": "th_TH",
     "steamPolicy": "ทั้งสองเกมบันทึกความคืบหน้าและการตั้งค่าไว้ใน PC โดยไม่ต้องมีบัญชี SoulSeoul แยกต่างหาก เมื่อเชื่อมต่อ Steam ระบบจะบันทึกความสำเร็จในบัญชี Steam ของคุณ หากเปิดใช้ Steam Cloud ไฟล์บันทึกที่กำหนดอาจซิงค์กับเซิร์ฟเวอร์ของ Valve",
     "localPolicy": "ไฟล์ในเครื่องอาจอยู่จนกว่าคุณจะบันทึกทับหรือลบ การลบไฟล์ไม่ได้ลบข้อมูลทั้งหมดที่ Steam หรือ Epic เก็บไว้โดยอัตโนมัติ Valve จัดการบัญชี Steam การซื้อ การชำระเงิน และข้อมูลบนคลาวด์ คุณจัดการข้อมูลหรือขอลบได้ผ่านการตั้งค่าบัญชีหรือฝ่ายสนับสนุน Steam",
@@ -1827,6 +2547,30 @@ window.SoulSeoulLanguages = {
     "metrics": "เพื่อให้บริการ Epic ประมวลผลรหัสเซสชันแบบสุ่ม จำนวนครั้งที่เรียก API เวลาแฝง รหัสสถานะ HTTP และรหัสภายในผ่าน EOS SDK",
     "retention": "Epic อาจบันทึก IP ต้นทางของคำขอ EOS และระบุว่าเก็บบันทึกนี้ไว้ 30 วัน ระยะเวลานี้ไม่ได้ใช้กับรหัสหรือข้อมูลทั้งหมด ระยะเวลาอื่นอาจต่างกันตามประเภทข้อมูล ความจำเป็นของบริการ และกฎหมาย",
     "request": "หากต้องการเข้าถึง แก้ไข ลบ หรือจำกัดการประมวลผล ให้ส่งชื่อเกมและคำขอไปยังอีเมลด้านล่าง อาจต้องใช้รายละเอียดเพิ่มเพื่อตรวจหาข้อมูล EOS เมื่อตรวจสอบผู้ขอและข้อมูลแล้ว SoulSeoul จะแจ้งขอบเขตและขั้นตอนที่ทำได้ผ่าน Epic อย่าส่งรหัสผ่านหรือรหัสยืนยัน",
-    "international": "ตามข้อกำหนดของ Epic บริษัทและผู้ให้บริการอาจประมวลผลข้อมูลในสหรัฐฯ และประเทศอื่นที่ดำเนินงาน"
+    "international": "ตามข้อกำหนดของ Epic บริษัทและผู้ให้บริการอาจประมวลผลข้อมูลในสหรัฐฯ และประเทศอื่นที่ดำเนินงาน",
+    "floodIntro": "น้ำท่วมห้องนั่งเล่นแล้ว! ใช้โหลแก้วตักน้ำ บิดไม้ถูพื้น หรือใช้พลังจิตเหวี่ยงลูกบอลน้ำออกไปนอกหน้าต่าง สนุกกับฟิสิกส์ของน้ำในเกมแอ็กชัน 3 มิติ ลุยเดี่ยวใน 21 สถานที่ทั่วโซล หรือเล่นออนไลน์เป็นทีมได้สูงสุด 8 คน",
+    "floodAction": "แอ็กชันฟิสิกส์ 3 มิติ",
+    "floodSingle": "ผู้เล่นคนเดียว",
+    "floodCaptions": [
+      "สายรุ้งจากห้องนั่งเล่นที่น้ำท่วม",
+      "ลูกบอลน้ำที่สระว่ายน้ำ",
+      "เล่นร่วมกับเพื่อนออนไลน์",
+      "ใช้หลุมดำระบายน้ำในร้านอินเทอร์เน็ต",
+      "ห้องเรียนน้ำท่วม",
+      "ข่าวในห้องกึ่งใต้ดิน",
+      "ตักน้ำในซาวน่าเกาหลี",
+      "สมาร์ตโฟนในเกม"
+    ],
+    "floodCover": "flood-cover-english.webp",
+    "floodShots": [
+      "flood-1-common.webp",
+      "flood-2-common.webp",
+      "flood-3-common.webp",
+      "flood-4-thai.webp",
+      "flood-5-common.webp",
+      "flood-6-thai.webp",
+      "flood-7-common.webp",
+      "flood-8-thai.webp"
+    ]
   }
 };
