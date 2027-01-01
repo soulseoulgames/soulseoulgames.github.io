@@ -81,7 +81,12 @@ window.SoulSeoulLanguages = {
       "flood-6-koreana.webp",
       "flood-7-common.webp",
       "flood-8-koreana.webp"
-    ]
+    ],
+    "bugHeading": "버그 신고",
+    "bugContents": "일시정지 메뉴에서 [버그 신고]를 열고 [보내기]를 눌렀을 때에만 신고를 전송합니다. 신고에는 게임 버전, 운영체제와 그래픽카드 등 PC 사양, 그래픽 설정, 현재 게임 내 장소와 진행 상태, 게임이 남긴 기록(로그), 직접 적은 내용과 화면 사진이 포함됩니다. 화면 사진은 보내기 전에 첨부를 끌 수 있습니다.",
+    "bugRemoval": "게임이 남긴 로그에서 이름, 계정 정보, 방 코드는 보내기 전에 지웁니다. 직접 적은 글과 화면 사진은 그대로 보내므로 화면에 보이던 이름이 담길 수 있습니다.",
+    "bugTransfer": "전송에 실패하면 신고가 PC에 남을 수 있으며, 게임이 같은 신고의 전송을 한 번 자동으로 재시도할 수 있습니다. 전송을 맡는 Cloudflare는 접속을 처리하는 동안 IP 주소를 다룹니다. 신고 접수 시스템도 과도한 요청을 막기 위해 IP 주소를 메모리에서 처리합니다.",
+    "bugDeletion": "보낸 내용은 버그를 고치는 데에만 쓰며 개발자만 볼 수 있는 비공개 저장소에 보관합니다. 아래 이메일로 신고 번호를 알려 주시면 해당 신고를 삭제합니다."
   },
   "en": {
     "name": "English",
@@ -164,7 +169,12 @@ window.SoulSeoulLanguages = {
       "flood-6-english.webp",
       "flood-7-common.webp",
       "flood-8-english.webp"
-    ]
+    ],
+    "bugHeading": "Bug reports",
+    "bugContents": "The game sends a report only when you open [Report a bug] in the pause menu and press [Send]. It includes the game version, PC specifications such as your operating system and graphics card, graphics settings, your current in-game location and progress, game logs, your message and a screenshot. You can turn off the screenshot before sending.",
+    "bugRemoval": "The game removes names, account details and room codes from its logs before sending. Your message and screenshot are sent as they are, so they may include names visible on screen.",
+    "bugTransfer": "If delivery fails, a copy may remain on your PC and the game may automatically retry sending the same report once. Cloudflare handles your IP address while processing the connection. The reporting service also processes it in memory to limit excessive requests.",
+    "bugDeletion": "Reports are used only to fix bugs and kept in a private repository accessible only to the developer. Email us your report number at the address below and we will delete that report."
   },
   "ja": {
     "name": "日本語",
@@ -247,7 +257,12 @@ window.SoulSeoulLanguages = {
       "flood-6-japanese.webp",
       "flood-7-common.webp",
       "flood-8-japanese.webp"
-    ]
+    ],
+    "bugHeading": "バグ報告",
+    "bugContents": "一時停止メニューで[バグを報告]を開き、[送信]を押したときだけ報告を送信します。報告には、ゲームのバージョン、OSやグラフィックカードなどのPCの仕様、グラフィック設定、ゲーム内の現在地と進行状況、ゲームのログ、入力した文章、スクリーンショットが含まれます。送信前に画像の添付をオフにできます。",
+    "bugRemoval": "送信前に、ゲームのログから名前、アカウント情報、ルームコードを削除します。入力した文章と画像はそのまま送信されるため、画面に表示された名前が含まれる場合があります。",
+    "bugTransfer": "送信に失敗すると報告がPCに残り、ゲームが同じ報告の送信を自動で一度だけ再試行する場合があります。通信時にCloudflareがIPアドレスを処理します。受付システムも過剰なリクエストを制限するため、IPアドレスをメモリ上で処理します。",
+    "bugDeletion": "報告はバグ修正のみに使用し、開発者のみが閲覧できる非公開リポジトリに保管します。下記のメールアドレスに報告番号をお知らせいただければ、該当する報告を削除します。"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -330,7 +345,12 @@ window.SoulSeoulLanguages = {
       "flood-6-schinese.webp",
       "flood-7-common.webp",
       "flood-8-schinese.webp"
-    ]
+    ],
+    "bugHeading": "错误报告",
+    "bugContents": "只有在暂停菜单中打开[报告错误]并按下[发送]后，游戏才会发送报告。报告包含游戏版本、操作系统和显卡等 PC 配置、图形设置、当前游戏内地点与进度、游戏日志、您填写的内容和屏幕截图。您可以在发送前关闭截图附件。",
+    "bugRemoval": "发送前，游戏会从日志中移除姓名、账号信息和房间代码。您填写的文字和截图会原样发送，因此可能包含屏幕上显示的姓名。",
+    "bugTransfer": "如果发送失败，报告可能保留在您的 PC 上，游戏可能会自动重试发送同一份报告一次。Cloudflare 在处理连接时会处理您的 IP 地址。接收系统也会在内存中处理该地址，以限制过多的请求。",
+    "bugDeletion": "报告仅用于修复错误，保存在只有开发者可查看的私有存储库中。将报告编号发送至下方邮箱，我们就会删除相应报告。"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -413,7 +433,12 @@ window.SoulSeoulLanguages = {
       "flood-6-tchinese.webp",
       "flood-7-common.webp",
       "flood-8-tchinese.webp"
-    ]
+    ],
+    "bugHeading": "錯誤回報",
+    "bugContents": "只有在暫停選單中開啟[回報錯誤]並按下[傳送]後，遊戲才會傳送回報。回報包含遊戲版本、作業系統和顯示卡等 PC 規格、圖形設定、目前的遊戲內地點與進度、遊戲紀錄檔、您填寫的內容和螢幕擷圖。傳送前可關閉附加擷圖的選項。",
+    "bugRemoval": "傳送前，遊戲會從紀錄檔移除姓名、帳號資訊和房間代碼。您填寫的文字和擷圖會原樣傳送，因此可能包含畫面上顯示的姓名。",
+    "bugTransfer": "若傳送失敗，回報可能留在您的 PC 上，遊戲可能會自動重試傳送同一份回報一次。Cloudflare 會在處理連線時處理您的 IP 位址。接收系統也會在記憶體中處理該位址，以限制過多的請求。",
+    "bugDeletion": "回報僅用於修正錯誤，並存放在只有開發者能查看的私人儲存庫。請將回報編號寄至下方信箱，我們會刪除該筆回報。"
   },
   "fr": {
     "name": "Français",
@@ -496,7 +521,12 @@ window.SoulSeoulLanguages = {
       "flood-6-french.webp",
       "flood-7-common.webp",
       "flood-8-french.webp"
-    ]
+    ],
+    "bugHeading": "Signalements de bugs",
+    "bugContents": "Le jeu envoie un rapport uniquement lorsque vous ouvrez [Signaler un bug] dans le menu pause et appuyez sur [Envoyer]. Il comprend la version du jeu, les caractéristiques du PC telles que le système et la carte graphique, les réglages graphiques, le lieu et la progression dans le jeu, les journaux du jeu, votre texte et une capture d’écran. Vous pouvez désactiver la capture avant l’envoi.",
+    "bugRemoval": "Le jeu retire les noms, les informations de compte et les codes de salon des journaux avant l’envoi. Votre texte et la capture sont transmis tels quels et peuvent contenir des noms visibles à l’écran.",
+    "bugTransfer": "En cas d’échec, le rapport peut rester sur votre PC et le jeu peut réessayer automatiquement de l’envoyer une fois. Cloudflare traite votre adresse IP lors de la connexion. Le service de réception la traite aussi en mémoire pour limiter les requêtes excessives.",
+    "bugDeletion": "Les rapports servent uniquement à corriger les bugs et sont conservés dans un dépôt privé que seul le développeur peut consulter. Envoyez votre numéro de rapport à l’adresse ci-dessous et nous supprimerons le rapport correspondant."
   },
   "de": {
     "name": "Deutsch",
@@ -579,7 +609,12 @@ window.SoulSeoulLanguages = {
       "flood-6-german.webp",
       "flood-7-common.webp",
       "flood-8-german.webp"
-    ]
+    ],
+    "bugHeading": "Fehlermeldungen",
+    "bugContents": "Das Spiel sendet eine Meldung nur, wenn du im Pausenmenü [Fehler melden] öffnest und [Senden] drückst. Sie enthält die Spielversion, PC-Daten wie Betriebssystem und Grafikkarte, Grafikeinstellungen, Ort und Fortschritt im Spiel, Spielprotokolle, deinen Text und einen Screenshot. Den Screenshot kannst du vor dem Senden abwählen.",
+    "bugRemoval": "Vor dem Versand entfernt das Spiel Namen, Kontodaten und Raumcodes aus den Protokollen. Dein Text und der Screenshot werden unverändert übermittelt und können Namen enthalten, die auf dem Bildschirm zu sehen waren.",
+    "bugTransfer": "Bei einem Fehler kann die Meldung auf deinem PC bleiben und das Spiel kann den Versand derselben Meldung einmal automatisch wiederholen. Cloudflare verarbeitet beim Verbindungsaufbau deine IP-Adresse. Der Empfangsdienst verarbeitet sie auch im Arbeitsspeicher, um übermäßige Anfragen zu begrenzen.",
+    "bugDeletion": "Wir nutzen Meldungen nur zur Fehlerbehebung und speichern sie in einem privaten Repository, das nur der Entwickler einsehen kann. Sende uns die Meldungsnummer an die unten genannte E-Mail-Adresse, dann löschen wir die zugehörige Meldung."
   },
   "es": {
     "name": "Español (España)",
@@ -662,7 +697,12 @@ window.SoulSeoulLanguages = {
       "flood-6-spanish.webp",
       "flood-7-common.webp",
       "flood-8-spanish.webp"
-    ]
+    ],
+    "bugHeading": "Informes de errores",
+    "bugContents": "El juego solo envía un informe cuando abres [Informar de un error] en el menú de pausa y pulsas [Enviar]. Incluye la versión del juego, las especificaciones del PC, como el sistema operativo y la tarjeta gráfica, los ajustes gráficos, el lugar y el progreso en el juego, los registros del juego, tu texto y una captura de pantalla. Puedes desactivar la captura antes de enviarlo.",
+    "bugRemoval": "Antes del envío, el juego elimina de los registros los nombres, los datos de cuenta y los códigos de sala. Tu texto y la imagen se envían sin modificar y pueden incluir nombres visibles en pantalla.",
+    "bugTransfer": "Si el envío falla, el informe puede quedar en tu PC y el juego puede reintentar enviarlo una vez de forma automática. Cloudflare trata tu dirección IP al gestionar la conexión. El servicio receptor también la procesa en memoria para limitar el exceso de solicitudes.",
+    "bugDeletion": "Los informes solo se usan para corregir errores y se guardan en un repositorio privado al que solo accede el desarrollador. Envíanos el número de informe al correo indicado a continuación y eliminaremos ese informe."
   },
   "es-419": {
     "name": "Español (Latinoamérica)",
@@ -745,7 +785,12 @@ window.SoulSeoulLanguages = {
       "flood-6-latam.webp",
       "flood-7-common.webp",
       "flood-8-latam.webp"
-    ]
+    ],
+    "bugHeading": "Reportes de errores",
+    "bugContents": "El juego solo envía un reporte cuando abres [Reportar un error] en el menú de pausa y presionas [Enviar]. Incluye la versión del juego, las especificaciones de tu PC, como el sistema operativo y la tarjeta gráfica, la configuración gráfica, el lugar y el progreso dentro del juego, los registros del juego, tu texto y una captura de pantalla. Puedes desactivar la captura antes de enviar.",
+    "bugRemoval": "El juego quita los nombres, los datos de las cuentas y los códigos de sala de los registros antes del envío. Tu texto y la captura se envían sin cambios, por lo que pueden incluir nombres visibles en pantalla.",
+    "bugTransfer": "Si el envío falla, el reporte puede quedar en tu PC y el juego puede volver a enviarlo automáticamente una vez. Cloudflare procesa tu dirección IP al gestionar la conexión. El servicio de recepción también la procesa en memoria para limitar el exceso de solicitudes.",
+    "bugDeletion": "Los reportes se usan solo para corregir errores y se guardan en un repositorio privado que solo el desarrollador puede consultar. Envíanos el número de reporte al correo que aparece abajo y eliminaremos ese reporte."
   },
   "pt": {
     "name": "Português (Portugal)",
@@ -828,7 +873,12 @@ window.SoulSeoulLanguages = {
       "flood-6-portuguese.webp",
       "flood-7-common.webp",
       "flood-8-portuguese.webp"
-    ]
+    ],
+    "bugHeading": "Relatórios de erros",
+    "bugContents": "O jogo só envia um relatório quando abres [Comunicar um erro] no menu de pausa e carregas em [Enviar]. Inclui a versão do jogo, as especificações do PC, como o sistema operativo e a placa gráfica, as definições gráficas, o local e o progresso no jogo, os registos do jogo, o teu texto e uma captura de ecrã. Podes desativar a captura antes do envio.",
+    "bugRemoval": "Antes do envio, o jogo retira dos registos os nomes, os dados de conta e os códigos de sala. O texto e a captura são enviados sem alterações e podem incluir nomes visíveis no ecrã.",
+    "bugTransfer": "Se o envio falhar, o relatório pode ficar no PC e o jogo pode tentar reenviá-lo automaticamente uma vez. A Cloudflare trata o teu endereço IP ao gerir a ligação. O serviço de receção também o trata em memória para limitar pedidos excessivos.",
+    "bugDeletion": "Os relatórios servem apenas para corrigir erros e ficam num repositório privado que só o programador pode consultar. Envia o número do relatório para o e-mail abaixo e eliminaremos esse relatório."
   },
   "pt-BR": {
     "name": "Português (Brasil)",
@@ -911,7 +961,12 @@ window.SoulSeoulLanguages = {
       "flood-6-brazilian.webp",
       "flood-7-common.webp",
       "flood-8-brazilian.webp"
-    ]
+    ],
+    "bugHeading": "Relatos de erros",
+    "bugContents": "O jogo só envia um relato quando você abre [Relatar um erro] no menu de pausa e pressiona [Enviar]. Ele inclui a versão do jogo, as especificações do PC, como o sistema operacional e a placa de vídeo, as configurações gráficas, o local e o progresso no jogo, os registros do jogo, seu texto e uma captura de tela. Você pode desativar a captura antes de enviar.",
+    "bugRemoval": "Antes do envio, o jogo remove nomes, dados de contas e códigos de sala dos registros. Seu texto e a captura são enviados sem alterações e podem incluir nomes que apareciam na tela.",
+    "bugTransfer": "Se o envio falhar, o relato pode ficar no PC e o jogo pode tentar reenviá-lo automaticamente uma vez. A Cloudflare processa seu endereço IP ao gerenciar a conexão. O serviço de recebimento também o processa na memória para limitar solicitações excessivas.",
+    "bugDeletion": "Os relatos são usados apenas para corrigir erros e ficam em um repositório privado que só o desenvolvedor pode consultar. Envie o número do relato ao e-mail abaixo e excluiremos o relato correspondente."
   },
   "it": {
     "name": "Italiano",
@@ -994,7 +1049,12 @@ window.SoulSeoulLanguages = {
       "flood-6-italian.webp",
       "flood-7-common.webp",
       "flood-8-italian.webp"
-    ]
+    ],
+    "bugHeading": "Segnalazioni di bug",
+    "bugContents": "Il gioco invia una segnalazione solo quando apri [Segnala un bug] nel menu di pausa e premi [Invia]. Sono inclusi la versione del gioco, le specifiche del PC come sistema operativo e scheda grafica, le impostazioni grafiche, la posizione e i progressi nel gioco, i registri del gioco, il tuo testo e una schermata. Puoi disattivare l’invio della schermata.",
+    "bugRemoval": "Prima dell’invio il gioco rimuove dai registri nomi, dati degli account e codici delle stanze. Il testo e la schermata vengono inviati senza modifiche e possono contenere nomi visibili sullo schermo.",
+    "bugTransfer": "Se l’invio non riesce, la segnalazione può rimanere sul PC e il gioco può riprovare a inviarla automaticamente una volta. Cloudflare tratta il tuo indirizzo IP durante la connessione. Anche il servizio di ricezione lo elabora in memoria per limitare le richieste eccessive.",
+    "bugDeletion": "Le segnalazioni servono solo a correggere i bug e sono conservate in un archivio privato consultabile soltanto dallo sviluppatore. Inviaci il numero della segnalazione all’indirizzo e-mail qui sotto e la elimineremo."
   },
   "nl": {
     "name": "Nederlands",
@@ -1077,7 +1137,12 @@ window.SoulSeoulLanguages = {
       "flood-6-dutch.webp",
       "flood-7-common.webp",
       "flood-8-dutch.webp"
-    ]
+    ],
+    "bugHeading": "Foutmeldingen",
+    "bugContents": "De game verstuurt alleen een melding als je in het pauzemenu [Bug melden] opent en op [Versturen] drukt. De melding bevat de gameversie, pc-specificaties zoals het besturingssysteem en de videokaart, grafische instellingen, je locatie en voortgang in de game, de logboeken van de game, je tekst en een screenshot. Je kunt het meesturen van de screenshot uitschakelen.",
+    "bugRemoval": "Vóór verzending verwijdert de game namen, accountgegevens en kamercodes uit de logboeken. Je tekst en screenshot worden ongewijzigd verzonden en kunnen namen bevatten die op het scherm stonden.",
+    "bugTransfer": "Als het versturen mislukt, kan de melding op je pc blijven staan en kan de game automatisch één keer opnieuw proberen dezelfde melding te versturen. Cloudflare verwerkt je IP-adres bij het afhandelen van de verbinding. De ontvangende dienst verwerkt het ook in het geheugen om overmatige verzoeken te beperken.",
+    "bugDeletion": "Meldingen worden alleen gebruikt om fouten te verhelpen en bewaard in een privéopslagplaats die alleen de ontwikkelaar kan inzien. Mail het meldingsnummer naar het onderstaande adres en we verwijderen de bijbehorende melding."
   },
   "da": {
     "name": "Dansk",
@@ -1160,7 +1225,12 @@ window.SoulSeoulLanguages = {
       "flood-6-danish.webp",
       "flood-7-common.webp",
       "flood-8-danish.webp"
-    ]
+    ],
+    "bugHeading": "Fejlrapporter",
+    "bugContents": "Spillet sender kun en rapport, når du åbner [Meld en fejl] i pausemenuen og trykker på [Send]. Den indeholder spilversionen, pc-specifikationer som styresystem og grafikkort, grafikindstillinger, sted og fremdrift i spillet, spillets logfiler, din tekst og et skærmbillede. Du kan fravælge skærmbilledet før afsendelse.",
+    "bugRemoval": "Spillet fjerner navne, kontooplysninger og rumkoder fra logfilerne før afsendelse. Din tekst og skærmbilledet sendes uændret og kan indeholde navne, der var synlige på skærmen.",
+    "bugTransfer": "Hvis afsendelsen mislykkes, kan rapporten blive på din pc, og spillet kan automatisk forsøge at sende den igen én gang. Cloudflare behandler din IP-adresse under forbindelsen. Modtagertjenesten behandler den også i hukommelsen for at begrænse for mange forespørgsler.",
+    "bugDeletion": "Rapporterne bruges kun til fejlrettelser og gemmes i et privat arkiv, som kun udvikleren kan læse. Send rapportnummeret til mailadressen nedenfor, så sletter vi rapporten."
   },
   "sv": {
     "name": "Svenska",
@@ -1243,7 +1313,12 @@ window.SoulSeoulLanguages = {
       "flood-6-swedish.webp",
       "flood-7-common.webp",
       "flood-8-swedish.webp"
-    ]
+    ],
+    "bugHeading": "Felrapporter",
+    "bugContents": "Spelet skickar en rapport först när du öppnar [Rapportera fel] i pausmenyn och trycker på [Skicka]. Den innehåller spelversion, datorspecifikationer som operativsystem och grafikkort, grafikinställningar, plats och framsteg i spelet, spelloggar, din text och en skärmbild. Du kan välja bort skärmbilden innan du skickar.",
+    "bugRemoval": "Spelet tar bort namn, kontouppgifter och rumskoder från loggarna före överföringen. Text och skärmbild skickas oförändrade och kan innehålla namn som syntes på skärmen.",
+    "bugTransfer": "Om överföringen misslyckas kan rapporten ligga kvar på datorn och spelet kan automatiskt försöka skicka samma rapport en gång till. Cloudflare behandlar din IP-adress när anslutningen hanteras. Mottagningstjänsten behandlar den också i minnet för att begränsa antalet förfrågningar.",
+    "bugDeletion": "Rapporter används bara för att åtgärda fel och sparas i ett privat arkiv som bara utvecklaren kan läsa. Skicka rapportnumret till e-postadressen nedan så raderar vi rapporten."
   },
   "no": {
     "name": "Norsk",
@@ -1326,7 +1401,12 @@ window.SoulSeoulLanguages = {
       "flood-6-norwegian.webp",
       "flood-7-common.webp",
       "flood-8-norwegian.webp"
-    ]
+    ],
+    "bugHeading": "Feilrapporter",
+    "bugContents": "Spillet sender bare en rapport når du åpner [Meld fra om feil] i pausemenyen og trykker på [Send]. Rapporten inneholder spillversjonen, PC-spesifikasjoner som operativsystem og skjermkort, grafikkinnstillinger, sted og fremdrift i spillet, spillogger, teksten din og et skjermbilde. Du kan velge bort skjermbildet før du sender.",
+    "bugRemoval": "Spillet fjerner navn, kontoopplysninger og romkoder fra loggene før sending. Teksten din og skjermbildet sendes uendret og kan inneholde navn som var synlige på skjermen.",
+    "bugTransfer": "Hvis sendingen mislykkes, kan rapporten bli liggende på PC-en, og spillet kan automatisk prøve å sende den samme rapporten én gang til. Cloudflare behandler IP-adressen din når forbindelsen håndteres. Mottakstjenesten behandler den også i minnet for å begrense antall forespørsler.",
+    "bugDeletion": "Rapportene brukes bare til å rette feil og lagres i et privat arkiv som bare utvikleren kan lese. Send rapportnummeret til e-postadressen nedenfor, så sletter vi rapporten."
   },
   "fi": {
     "name": "Suomi",
@@ -1409,7 +1489,12 @@ window.SoulSeoulLanguages = {
       "flood-6-finnish.webp",
       "flood-7-common.webp",
       "flood-8-finnish.webp"
-    ]
+    ],
+    "bugHeading": "Virheilmoitukset",
+    "bugContents": "Peli lähettää ilmoituksen vain, kun avaat taukovalikosta kohdan [Ilmoita virheestä] ja painat [Lähetä]. Mukana ovat peliversio, tietokoneen tiedot kuten käyttöjärjestelmä ja näytönohjain, grafiikka-asetukset, sijainti ja edistyminen pelissä, pelin lokit, kirjoittamasi teksti ja kuvakaappaus. Voit jättää kuvakaappauksen pois ennen lähetystä.",
+    "bugRemoval": "Peli poistaa lokeista nimet, tilitiedot ja huonekoodit ennen lähetystä. Teksti ja kuvakaappaus lähetetään sellaisinaan, joten niissä voi olla näytöllä näkyneitä nimiä.",
+    "bugTransfer": "Jos lähetys epäonnistuu, ilmoitus voi jäädä tietokoneelle ja peli voi yrittää lähettää sen automaattisesti vielä kerran. Cloudflare käsittelee IP-osoitettasi yhteyden aikana. Vastaanottopalvelu käsittelee sitä myös muistissa rajoittaakseen liiallisia pyyntöjä.",
+    "bugDeletion": "Ilmoituksia käytetään vain virheiden korjaamiseen. Ne säilytetään yksityisessä tietovarastossa, jota vain kehittäjä voi lukea. Lähetä ilmoituksen numero alla olevaan sähköpostiosoitteeseen, niin poistamme kyseisen ilmoituksen."
   },
   "pl": {
     "name": "Polski",
@@ -1492,7 +1577,12 @@ window.SoulSeoulLanguages = {
       "flood-6-polish.webp",
       "flood-7-common.webp",
       "flood-8-polish.webp"
-    ]
+    ],
+    "bugHeading": "Zgłoszenia błędów",
+    "bugContents": "Gra wysyła zgłoszenie tylko wtedy, gdy w menu pauzy wybierzesz [Zgłoś błąd] i naciśniesz [Wyślij]. Zgłoszenie zawiera wersję gry, dane komputera, takie jak system operacyjny i karta graficzna, ustawienia grafiki, miejsce i postępy w grze, dzienniki gry, wpisany tekst oraz zrzut ekranu. Możesz wyłączyć dołączanie zrzutu przed wysłaniem.",
+    "bugRemoval": "Przed wysyłką gra usuwa z dzienników imiona i nazwy użytkowników, dane kont oraz kody pokoi. Tekst i zrzut ekranu są wysyłane bez zmian, więc mogą zawierać nazwy widoczne na ekranie.",
+    "bugTransfer": "Jeśli wysyłka się nie powiedzie, zgłoszenie może pozostać na komputerze, a gra może raz automatycznie ponowić próbę wysłania tego samego zgłoszenia. Cloudflare przetwarza adres IP podczas obsługi połączenia. System odbierający przetwarza go też w pamięci, aby ograniczyć nadmiar żądań.",
+    "bugDeletion": "Zgłoszenia służą wyłącznie do naprawy błędów i są przechowywane w prywatnym repozytorium dostępnym tylko dla twórcy gry. Prześlij numer zgłoszenia na poniższy adres e-mail, a usuniemy to zgłoszenie."
   },
   "cs": {
     "name": "Čeština",
@@ -1575,7 +1665,12 @@ window.SoulSeoulLanguages = {
       "flood-6-czech.webp",
       "flood-7-common.webp",
       "flood-8-czech.webp"
-    ]
+    ],
+    "bugHeading": "Hlášení chyb",
+    "bugContents": "Hra odešle hlášení pouze tehdy, když v nabídce pauzy otevřeš [Nahlásit chybu] a stiskneš [Odeslat]. Součástí je verze hry, údaje o počítači, například operační systém a grafická karta, nastavení grafiky, aktuální místo a postup ve hře, herní protokoly, tvůj text a snímek obrazovky. Přiložení snímku můžeš před odesláním vypnout.",
+    "bugRemoval": "Před odesláním hra z protokolů odstraní jména, údaje o účtech a kódy místností. Text a snímek se odešlou beze změn, takže mohou obsahovat jména zobrazená na obrazovce.",
+    "bugTransfer": "Pokud se odeslání nezdaří, může hlášení zůstat v počítači a hra se jej může automaticky pokusit odeslat ještě jednou. Cloudflare při zpracování spojení pracuje s tvou IP adresou. Přijímací služba ji také zpracovává v paměti kvůli omezení nadměrných požadavků.",
+    "bugDeletion": "Hlášení používáme výhradně k opravě chyb a uchováváme je v soukromém úložišti, které může číst jen vývojář. Pošli nám číslo hlášení na níže uvedený e-mail a příslušné hlášení smažeme."
   },
   "ru": {
     "name": "Русский",
@@ -1658,7 +1753,12 @@ window.SoulSeoulLanguages = {
       "flood-6-russian.webp",
       "flood-7-common.webp",
       "flood-8-russian.webp"
-    ]
+    ],
+    "bugHeading": "Отчёты об ошибках",
+    "bugContents": "Игра отправляет отчёт, только когда вы выбираете [Сообщить об ошибке] в меню паузы и нажимаете [Отправить]. В отчёт входят версия игры, характеристики ПК, включая операционную систему и видеокарту, настройки графики, текущее место и прогресс в игре, игровые журналы, ваш текст и снимок экрана. Прикрепление снимка можно отключить перед отправкой.",
+    "bugRemoval": "Перед отправкой игра удаляет из журналов имена, данные учётных записей и коды комнат. Ваш текст и снимок экрана отправляются без изменений, поэтому в них могут остаться имена, видимые на экране.",
+    "bugTransfer": "Если отправка не удалась, отчёт может остаться на ПК, а игра может автоматически повторить отправку того же отчёта один раз. Cloudflare обрабатывает IP-адрес при обслуживании соединения. Сервис приёма также обрабатывает его в памяти для ограничения частоты запросов.",
+    "bugDeletion": "Отчёты используются только для исправления ошибок и хранятся в закрытом репозитории, который может просматривать только разработчик. Пришлите номер отчёта на указанный ниже адрес электронной почты, и мы удалим этот отчёт."
   },
   "uk": {
     "name": "Українська",
@@ -1741,7 +1841,12 @@ window.SoulSeoulLanguages = {
       "flood-6-ukrainian.webp",
       "flood-7-common.webp",
       "flood-8-ukrainian.webp"
-    ]
+    ],
+    "bugHeading": "Звіти про помилки",
+    "bugContents": "Гра надсилає звіт, лише коли ви вибираєте [Повідомити про помилку] у меню паузи й натискаєте [Надіслати]. Звіт містить версію гри, характеристики ПК, зокрема операційну систему й відеокарту, налаштування графіки, поточне місце та прогрес у грі, ігрові журнали, ваш текст і знімок екрана. Перед надсиланням можна вимкнути додавання знімка.",
+    "bugRemoval": "Перед надсиланням гра видаляє з журналів імена, дані облікових записів і коди кімнат. Текст і знімок екрана надсилаються без змін, тому можуть містити імена, видимі на екрані.",
+    "bugTransfer": "Якщо надіслати звіт не вдалося, він може залишитися на ПК, а гра може один раз автоматично повторити спробу надсилання. Cloudflare обробляє IP-адресу під час обслуговування з’єднання. Служба приймання також обробляє її в пам’яті, щоб обмежити надмірну кількість запитів.",
+    "bugDeletion": "Звіти використовуються лише для виправлення помилок і зберігаються в приватному сховищі, яке може переглядати лише розробник. Надішліть номер звіту на вказану нижче електронну адресу, і ми видалимо цей звіт."
   },
   "bg": {
     "name": "Български",
@@ -1824,7 +1929,12 @@ window.SoulSeoulLanguages = {
       "flood-6-bulgarian.webp",
       "flood-7-common.webp",
       "flood-8-bulgarian.webp"
-    ]
+    ],
+    "bugHeading": "Сигнали за грешки",
+    "bugContents": "Играта изпраща сигнал само когато отвориш [Съобщи за грешка] в менюто за пауза и натиснеш [Изпрати]. Сигналът включва версията на играта, данни за компютъра като операционна система и видеокарта, графичните настройки, текущото място и напредъка в играта, дневниците на играта, твоя текст и екранна снимка. Можеш да изключиш прикачването на снимката преди изпращане.",
+    "bugRemoval": "Преди изпращане играта премахва имената, данните за профили и кодовете на стаи от дневниците. Текстът и снимката се изпращат без промяна и може да съдържат имена, видими на екрана.",
+    "bugTransfer": "Ако изпращането е неуспешно, сигналът може да остане на компютъра и играта може автоматично да опита да го изпрати още веднъж. Cloudflare обработва твоя IP адрес при осъществяване на връзката. Приемащата услуга също го обработва в паметта, за да ограничава прекомерните заявки.",
+    "bugDeletion": "Сигналите се използват само за отстраняване на грешки и се пазят в частно хранилище, което може да преглежда само разработчикът. Изпрати ни номера на сигнала на имейла по-долу и ще изтрием съответния сигнал."
   },
   "hu": {
     "name": "Magyar",
@@ -1907,7 +2017,12 @@ window.SoulSeoulLanguages = {
       "flood-6-hungarian.webp",
       "flood-7-common.webp",
       "flood-8-hungarian.webp"
-    ]
+    ],
+    "bugHeading": "Hibajelentések",
+    "bugContents": "A játék csak akkor küld jelentést, ha a szünet menüben megnyitod a [Hiba jelentése] lehetőséget, és megnyomod a [Küldés] gombot. A jelentés tartalmazza a játék verzióját, a számítógép adatait, például az operációs rendszert és a videokártyát, a grafikai beállításokat, az aktuális játékbeli helyet és előrehaladást, a játék naplóit, a szövegedet és egy képernyőképet. A kép csatolását küldés előtt kikapcsolhatod.",
+    "bugRemoval": "Küldés előtt a játék eltávolítja a naplókból a neveket, a fiókadatokat és a szobakódokat. A szöveg és a kép változtatás nélkül kerül elküldésre, így a képernyőn látható nevek is szerepelhetnek bennük.",
+    "bugTransfer": "Sikertelen küldés esetén a jelentés a gépen maradhat, és a játék egyszer automatikusan újrapróbálhatja ugyanannak a jelentésnek az elküldését. A Cloudflare a kapcsolat kezelése során kezeli az IP-címedet. A fogadó szolgáltatás a túl sok kérés korlátozásához a memóriában is feldolgozza.",
+    "bugDeletion": "A jelentéseket kizárólag hibajavításra használjuk, és csak a fejlesztő által olvasható privát tárhelyen őrizzük. Ha elküldöd a jelentés számát az alábbi e-mail-címre, töröljük az adott jelentést."
   },
   "ro": {
     "name": "Română",
@@ -1990,7 +2105,12 @@ window.SoulSeoulLanguages = {
       "flood-6-romanian.webp",
       "flood-7-common.webp",
       "flood-8-romanian.webp"
-    ]
+    ],
+    "bugHeading": "Raportarea erorilor",
+    "bugContents": "Jocul trimite un raport numai când deschizi [Raportează o eroare] din meniul de pauză și apeși [Trimite]. Raportul include versiunea jocului, specificațiile PC-ului, cum ar fi sistemul de operare și placa video, setările grafice, locul și progresul în joc, jurnalele jocului, textul introdus și o captură de ecran. Poți dezactiva atașarea capturii înainte de trimitere.",
+    "bugRemoval": "Înainte de trimitere, jocul elimină din jurnale numele, datele conturilor și codurile camerelor. Textul și captura se trimit nemodificate, deci pot include nume care apăreau pe ecran.",
+    "bugTransfer": "Dacă trimiterea eșuează, raportul poate rămâne pe PC și jocul poate reîncerca automat trimiterea lui o singură dată. Cloudflare prelucrează adresa IP în timpul conexiunii. Serviciul de primire o prelucrează și în memorie pentru a limita numărul excesiv de solicitări.",
+    "bugDeletion": "Rapoartele sunt folosite doar pentru remedierea erorilor și sunt păstrate într-un spațiu privat pe care numai dezvoltatorul îl poate consulta. Trimite numărul raportului la adresa de e-mail de mai jos și vom șterge raportul respectiv."
   },
   "el": {
     "name": "Ελληνικά",
@@ -2073,7 +2193,12 @@ window.SoulSeoulLanguages = {
       "flood-6-greek.webp",
       "flood-7-common.webp",
       "flood-8-greek.webp"
-    ]
+    ],
+    "bugHeading": "Αναφορές σφαλμάτων",
+    "bugContents": "Το παιχνίδι στέλνει αναφορά μόνο όταν ανοίξεις την επιλογή [Αναφορά σφάλματος] στο μενού παύσης και πατήσεις [Αποστολή]. Περιλαμβάνει την έκδοση του παιχνιδιού, στοιχεία του υπολογιστή όπως το λειτουργικό σύστημα και η κάρτα γραφικών, ρυθμίσεις γραφικών, το τρέχον σημείο και την πρόοδο στο παιχνίδι, αρχεία καταγραφής, το κείμενό σου και ένα στιγμιότυπο οθόνης. Μπορείς να απενεργοποιήσεις την επισύναψη εικόνας πριν από την αποστολή.",
+    "bugRemoval": "Πριν από την αποστολή, το παιχνίδι αφαιρεί ονόματα, στοιχεία λογαριασμών και κωδικούς δωματίων από τα αρχεία καταγραφής. Το κείμενο και η εικόνα αποστέλλονται χωρίς αλλαγές και μπορεί να περιλαμβάνουν ονόματα που εμφανίζονταν στην οθόνη.",
+    "bugTransfer": "Αν αποτύχει η αποστολή, η αναφορά μπορεί να παραμείνει στον υπολογιστή και το παιχνίδι μπορεί να επιχειρήσει αυτόματα άλλη μία φορά να τη στείλει. Η Cloudflare επεξεργάζεται τη διεύθυνση IP κατά τη σύνδεση. Η υπηρεσία παραλαβής την επεξεργάζεται επίσης στη μνήμη για να περιορίζει τα υπερβολικά αιτήματα.",
+    "bugDeletion": "Οι αναφορές χρησιμοποιούνται μόνο για διόρθωση σφαλμάτων και φυλάσσονται σε ιδιωτικό αποθετήριο προσβάσιμο μόνο στον δημιουργό του παιχνιδιού. Στείλε τον αριθμό της αναφοράς στο παρακάτω email και θα διαγράψουμε την αναφορά."
   },
   "tr": {
     "name": "Türkçe",
@@ -2156,7 +2281,12 @@ window.SoulSeoulLanguages = {
       "flood-6-turkish.webp",
       "flood-7-common.webp",
       "flood-8-turkish.webp"
-    ]
+    ],
+    "bugHeading": "Hata bildirimleri",
+    "bugContents": "Oyun yalnızca duraklatma menüsünde [Hata bildir] seçeneğini açıp [Gönder] düğmesine bastığında bildirim gönderir. Bildirimde oyun sürümü, işletim sistemi ve ekran kartı gibi bilgisayar özellikleri, grafik ayarları, oyun içindeki konumun ve ilerlemen, oyun günlükleri, yazdığın metin ve ekran görüntüsü yer alır. Göndermeden önce ekran görüntüsü ekleme seçeneğini kapatabilirsin.",
+    "bugRemoval": "Oyun göndermeden önce günlüklerden adları, hesap bilgilerini ve oda kodlarını kaldırır. Metin ve ekran görüntüsü değiştirilmeden gönderildiği için ekranda görünen adları içerebilir.",
+    "bugTransfer": "Gönderim başarısız olursa bildirim bilgisayarda kalabilir ve oyun aynı bildirimi otomatik olarak bir kez daha göndermeyi deneyebilir. Cloudflare bağlantı sırasında IP adresini işler. Bildirimleri alan hizmet de aşırı istekleri sınırlamak için bu adresi bellekte işler.",
+    "bugDeletion": "Bildirimler yalnızca hataları düzeltmek için kullanılır ve sadece geliştiricinin okuyabildiği özel bir depoda saklanır. Bildirim numarasını aşağıdaki e-posta adresine ilettiğinde ilgili bildirimi sileriz."
   },
   "ar": {
     "name": "العربية",
@@ -2239,7 +2369,12 @@ window.SoulSeoulLanguages = {
       "flood-6-arabic.webp",
       "flood-7-common.webp",
       "flood-8-arabic.webp"
-    ]
+    ],
+    "bugHeading": "بلاغات الأخطاء",
+    "bugContents": "لا ترسل اللعبة بلاغًا إلا عند فتح [الإبلاغ عن خطأ] من قائمة الإيقاف المؤقت والضغط على [إرسال]. يتضمن البلاغ إصدار اللعبة ومواصفات الكمبيوتر مثل نظام التشغيل وبطاقة الرسومات وإعدادات الرسومات ومكانك الحالي وتقدّمك داخل اللعبة وسجلات اللعبة والنص الذي كتبته ولقطة شاشة. يمكنك إلغاء إرفاق لقطة الشاشة قبل الإرسال.",
+    "bugRemoval": "تحذف اللعبة الأسماء وبيانات الحسابات ورموز الغرف من السجلات قبل الإرسال. يُرسل النص ولقطة الشاشة كما هما، لذا قد يتضمنان أسماء ظهرت على الشاشة.",
+    "bugTransfer": "إذا تعذّر الإرسال، فقد يبقى البلاغ على جهازك وقد تحاول اللعبة إرساله تلقائيًا مرة أخرى فقط. تعالج Cloudflare عنوان IP الخاص بك أثناء معالجة الاتصال. وتعالجه خدمة استقبال البلاغات أيضًا في الذاكرة للحد من الطلبات المفرطة.",
+    "bugDeletion": "تُستخدم البلاغات لإصلاح الأخطاء فقط، وتُحفظ في مستودع خاص لا يمكن لأحد الاطلاع عليه سوى المطوّر. أرسل رقم البلاغ إلى البريد الإلكتروني أدناه وسنحذف البلاغ المعني."
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -2322,7 +2457,12 @@ window.SoulSeoulLanguages = {
       "flood-6-indonesian.webp",
       "flood-7-common.webp",
       "flood-8-indonesian.webp"
-    ]
+    ],
+    "bugHeading": "Laporan bug",
+    "bugContents": "Gim hanya mengirim laporan saat kamu membuka [Laporkan bug] di menu jeda dan menekan [Kirim]. Laporan berisi versi gim, spesifikasi PC seperti sistem operasi dan kartu grafis, pengaturan grafis, lokasi dan progres saat ini di dalam gim, log gim, teks yang kamu tulis, serta tangkapan layar. Kamu bisa menonaktifkan lampiran tangkapan layar sebelum mengirim.",
+    "bugRemoval": "Gim menghapus nama, informasi akun, dan kode ruang dari log sebelum pengiriman. Teks dan tangkapan layar dikirim apa adanya sehingga bisa memuat nama yang terlihat di layar.",
+    "bugTransfer": "Jika pengiriman gagal, laporan mungkin tetap tersimpan di PC dan gim dapat mencoba mengirim kembali laporan yang sama secara otomatis satu kali. Cloudflare memproses alamat IP saat menangani koneksi. Layanan penerima juga memprosesnya di memori untuk membatasi permintaan berlebihan.",
+    "bugDeletion": "Laporan hanya digunakan untuk memperbaiki bug dan disimpan di repositori pribadi yang hanya dapat dibaca oleh pengembang. Kirim nomor laporan ke alamat email di bawah dan kami akan menghapus laporan tersebut."
   },
   "ms": {
     "name": "Bahasa Melayu",
@@ -2405,7 +2545,12 @@ window.SoulSeoulLanguages = {
       "flood-6-malay.webp",
       "flood-7-common.webp",
       "flood-8-malay.webp"
-    ]
+    ],
+    "bugHeading": "Laporan pepijat",
+    "bugContents": "Permainan hanya menghantar laporan apabila anda membuka [Laporkan pepijat] dalam menu jeda dan menekan [Hantar]. Laporan merangkumi versi permainan, spesifikasi PC seperti sistem pengendalian dan kad grafik, tetapan grafik, lokasi dan kemajuan semasa dalam permainan, log permainan, teks anda serta tangkapan skrin. Anda boleh mematikan pilihan untuk menyertakan tangkapan skrin sebelum menghantar.",
+    "bugRemoval": "Permainan memadamkan nama, maklumat akaun dan kod bilik daripada log sebelum penghantaran. Teks dan tangkapan skrin dihantar tanpa perubahan dan mungkin mengandungi nama yang terpapar pada skrin.",
+    "bugTransfer": "Jika penghantaran gagal, laporan mungkin kekal pada PC dan permainan boleh cuba menghantar semula laporan yang sama sekali lagi secara automatik. Cloudflare memproses alamat IP anda semasa mengendalikan sambungan. Perkhidmatan penerima juga memprosesnya dalam memori untuk mengehadkan permintaan berlebihan.",
+    "bugDeletion": "Laporan hanya digunakan untuk membaiki pepijat dan disimpan dalam repositori peribadi yang hanya boleh dibaca oleh pembangun. Hantar nombor laporan ke alamat e-mel di bawah dan kami akan memadamkan laporan berkenaan."
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -2488,7 +2633,12 @@ window.SoulSeoulLanguages = {
       "flood-6-vietnamese.webp",
       "flood-7-common.webp",
       "flood-8-vietnamese.webp"
-    ]
+    ],
+    "bugHeading": "Báo cáo lỗi",
+    "bugContents": "Trò chơi chỉ gửi báo cáo khi bạn mở [Báo lỗi] trong menu tạm dừng và nhấn [Gửi]. Báo cáo gồm phiên bản trò chơi, cấu hình PC như hệ điều hành và card đồ họa, cài đặt đồ họa, vị trí và tiến trình hiện tại trong trò chơi, nhật ký trò chơi, nội dung bạn nhập và ảnh chụp màn hình. Bạn có thể tắt tùy chọn đính kèm ảnh trước khi gửi.",
+    "bugRemoval": "Trò chơi xóa tên, thông tin tài khoản và mã phòng khỏi nhật ký trước khi gửi. Văn bản và ảnh chụp màn hình được gửi nguyên trạng nên có thể chứa tên đã xuất hiện trên màn hình.",
+    "bugTransfer": "Nếu gửi không thành công, báo cáo có thể vẫn còn trên PC và trò chơi có thể tự động thử gửi lại báo cáo đó một lần. Cloudflare xử lý địa chỉ IP khi xử lý kết nối. Dịch vụ nhận báo cáo cũng xử lý địa chỉ này trong bộ nhớ để hạn chế yêu cầu quá mức.",
+    "bugDeletion": "Báo cáo chỉ được dùng để sửa lỗi và được lưu trong kho riêng mà chỉ nhà phát triển có thể đọc. Hãy gửi mã số báo cáo tới địa chỉ email dưới đây và chúng tôi sẽ xóa báo cáo đó."
   },
   "th": {
     "name": "ไทย",
@@ -2571,6 +2721,11 @@ window.SoulSeoulLanguages = {
       "flood-6-thai.webp",
       "flood-7-common.webp",
       "flood-8-thai.webp"
-    ]
+    ],
+    "bugHeading": "การแจ้งบั๊ก",
+    "bugContents": "เกมจะส่งรายงานเมื่อคุณเปิด [แจ้งบั๊ก] ในเมนูหยุดชั่วคราวแล้วกด [ส่ง] เท่านั้น รายงานประกอบด้วยเวอร์ชันของเกม ข้อมูลจำเพาะของ PC เช่น ระบบปฏิบัติการและการ์ดจอ การตั้งค่ากราฟิก สถานที่ปัจจุบันและความคืบหน้าในเกม บันทึกของเกม ข้อความที่คุณพิมพ์ และภาพหน้าจอ คุณสามารถปิดการแนบภาพหน้าจอก่อนส่งได้",
+    "bugRemoval": "ก่อนส่ง เกมจะลบชื่อ ข้อมูลบัญชี และรหัสห้องออกจากบันทึกของเกม ข้อความและภาพหน้าจอจะถูกส่งโดยไม่มีการแก้ไข จึงอาจมีชื่อที่ปรากฏบนหน้าจอ",
+    "bugTransfer": "หากส่งไม่สำเร็จ รายงานอาจคงอยู่ใน PC และเกมอาจลองส่งรายงานเดิมอีกหนึ่งครั้งโดยอัตโนมัติ Cloudflare ประมวลผลที่อยู่ IP ขณะจัดการการเชื่อมต่อ ระบบรับรายงานยังประมวลผลที่อยู่นี้ในหน่วยความจำเพื่อจำกัดคำขอที่มากเกินไป",
+    "bugDeletion": "เราใช้รายงานเพื่อแก้ไขบั๊กเท่านั้นและเก็บไว้ในพื้นที่จัดเก็บส่วนตัวที่มีเพียงผู้พัฒนาเท่านั้นที่อ่านได้ ส่งหมายเลขรายงานมาที่อีเมลด้านล่างแล้วเราจะลบรายงานนั้น"
   }
 };
